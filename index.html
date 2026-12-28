@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#c8261c">
+<title>新メニューサーチ</title>
+<meta name="claude:search" content="よく行く飲食店・カフェの季節限定や期間限定メニューとコンビニのキャンペーンを一か所で見られるスマホ向けアプリ。画面の上に、星を付けた店の限定メニューの期間を今日から2週間の横棒グラフ（ガントチャート）で常に表示し、名古屋駅周辺の店と駅ビルの限定メニュー・催しも載せる。最初の★タブは星を付けた店のカレンダーだけ。飲食店・コンビニ・名古屋の各タブは店を選ぶ所と、押した1店のカレンダー。2週間以内に終わる予定・始まる予定だけを集めたタブもある。メニューとキャンペーンは一覧タブにまとめ、店や種類で絞り込み、発売中・もうすぐ・終了間近の目印で見分ける。赤い帯のタブと白いカードの一覧。新商品チェッカー、限定メニュー一覧。">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="新メニュー">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@800&family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#16110f);--card:light-dark(#fff,#221a17);--soft:light-dark(#fbf3e4,#2b211d);--ink:light-dark(#1d1613,#f7eee8);--sub:light-dark(#5c4f49,#cbbab2);--line:light-dark(#eadfd6,#41332d);--red:light-dark(#c8261c,#ff6b5c);--band:light-dark(#c8261c,#7d1711);--mus:#f4b400;--blue:light-dark(#1f5d99,#7fb6ee);--grey:light-dark(#6f625c,#a8988f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--blue)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+main{max-width:880px;margin:0 auto}
+#pin{position:sticky;top:0;z-index:6;background:var(--bg);border-bottom:2px solid var(--line);box-shadow:0 2px 8px rgb(0 0 0/.08)}
+.ph{background:var(--band);display:flex;align-items:center;gap:2px;padding:3px max(8px,calc((100% - 880px)/2))}
+.ph{overflow-x:auto;scrollbar-width:none}
+.ph a{flex:1 0 auto;justify-content:center;color:#fff;text-decoration:none;font-weight:700;font-size:13px;padding:0 5px;min-height:40px;display:flex;align-items:center;border-radius:99px;white-space:nowrap}
+.ph a[aria-current=page]{background:#fff;color:#c8261c}
+.ph button{font:inherit;font-size:13px;font-weight:700;border:0;border-radius:99px;min-height:40px;padding:0 10px;background:rgb(255 255 255/.2);color:#fff;cursor:pointer;white-space:nowrap}
+#gantt{padding:0 max(8px,calc((100% - 880px)/2)) 2px}
+.ax .lb{display:flex;align-items:center;gap:4px}
+#fold{font:inherit;font-size:12px;font-weight:700;border:0;border-radius:99px;background:var(--soft);color:var(--sub);min-height:22px;padding:0 8px;cursor:pointer}
+#fold.unfold{display:block;width:100%;min-height:36px;margin:4px 0;font-size:13px}
+#pin.full .gbody{max-height:calc(100vh - 90px);max-height:calc(100svh - 90px)}
+section{scroll-margin-top:calc(var(--pinh,0px) + 8px)}
+main{padding:8px 16px 40px}
+section[hidden],[hidden]{display:none!important}
+input[type=search],select{font:inherit;font-size:16px;padding:10px 12px;border:2px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);min-height:44px}
+input[type=search]{width:100%}
+:focus-visible{outline:3px solid var(--mus);outline-offset:2px}
+.row{display:flex;gap:6px;overflow-x:auto;padding:4px 16px 6px;margin:6px -16px 0;scrollbar-width:none}
+.chip{flex:none;border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:6px 14px;font:inherit;font-size:14px;min-height:40px;cursor:pointer;white-space:nowrap}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip small{opacity:.7;margin-left:3px}
+.bar{display:flex;align-items:center;gap:8px;margin:8px 0 4px;font-size:13px;color:var(--sub)}
+.bar span{flex:1}
+.bar select{font-size:14px;min-height:40px;padding:6px 8px}
+.list{display:grid;gap:10px;margin-top:6px}
+@media(min-width:700px){.list{grid-template-columns:1fr 1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;display:flex;flex-direction:column;gap:4px}
+.card .top{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.sn{font:inherit;font-size:13px;font-weight:700;color:var(--red);background:none;border:0;padding:6px 0;cursor:pointer;margin-right:auto;text-align:left;min-height:32px}
+.sn .fv{color:var(--mus)}
+.bd{font-size:12px;font-weight:700;border-radius:6px;padding:2px 8px;white-space:nowrap}
+.b-on{background:light-dark(#e7f2ea,#1f3326);color:light-dark(#1d6b38,#8fd6a5)}
+.b-soon{background:light-dark(#e6eef8,#1b2a3b);color:var(--blue)}
+.b-end{background:light-dark(#fde7e5,#40201c);color:var(--red)}
+.b-new{background:var(--mus);color:#1d1613}
+.b-unseen{background:var(--red);color:#fff}
+.card h3{font-size:17px;line-height:1.35;margin:2px 0 0}
+.card .d{margin:0;color:var(--sub);font-size:14px}
+.card .m{margin:2px 0 0;font-size:14px}
+.card .m b{font-size:15px}
+.card .s{margin:2px 0 0;font-size:12px;color:var(--grey)}
+.card .s a{font-size:14px;font-weight:700;display:inline-flex;align-items:center;min-height:32px}
+.empty{background:var(--soft);border-radius:14px;padding:16px;color:var(--sub)}
+details{margin-top:18px;background:var(--soft);border-radius:14px;padding:4px 14px 10px}
+summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:6px;margin:6px 0}
+.grid h4{grid-column:1/-1;margin:10px 0 0;font-size:13px;color:var(--sub)}
+.st{display:flex;align-items:center;gap:6px;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px 10px;min-height:44px;cursor:pointer;text-align:left;font:inherit;font-size:14px;color:var(--ink)}
+.st[aria-pressed=true]{border-color:var(--mus);box-shadow:inset 0 0 0 2px var(--mus)}
+.st i{font-style:normal;margin-left:auto;color:var(--mus)}
+.st small{color:var(--grey);font-size:12px}
+.note{font-size:13px;color:var(--sub)}
+.sup{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+.sup h3{margin:0;font-size:18px}
+.sup .k{margin:4px 0;font-size:14px}
+.sup ul{margin:6px 0;padding-left:1.2em}
+.sup li{font-size:15px}
+.sup li b{color:var(--red)}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:10px;background:var(--red);color:#fff;font-weight:700;text-decoration:none;font-size:15px;margin-top:6px}
+.btn.alt{background:none;color:var(--blue);border:2px solid var(--line)}
+.gr{--lw:clamp(100px,34%,260px);display:grid;grid-template-columns:var(--lw) minmax(0,1fr);align-items:center}
+.lb{display:block;font-size:12px;line-height:22px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-right:6px;color:var(--ink)}
+a.lb{text-decoration:none}
+.lb.no{color:var(--grey)}
+.ax{border-bottom:1px solid var(--line)}
+.ax .lb{font-weight:700;color:var(--red)}
+.tr{display:grid;grid-template-columns:repeat(14,minmax(0,1fr));height:22px;background:repeating-linear-gradient(90deg,transparent 0 calc(100%/14 - 1px),var(--line) calc(100%/14 - 1px) calc(100%/14))}
+.ax .tr{background:none}
+.ax .tr div{text-align:center;font-size:11px;font-weight:700;line-height:20px;color:var(--sub)}
+.ax .tr .sun{color:var(--red)}.ax .tr .sat{color:var(--blue)}
+.ax .tr .td{background:var(--ink);color:var(--bg);border-radius:4px}
+.gbody{max-height:calc(42vh - 70px);max-height:max(110px,calc(42svh - 70px));overflow-y:auto;overscroll-behavior:contain}
+.gs{position:sticky;top:0;z-index:3;display:flex;align-items:center;background:var(--soft);font-size:12px;font-weight:700;padding:0 0 0 6px;line-height:18px;color:var(--red);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.gs .hb{margin-left:auto;flex:none;font:inherit;font-size:11px;font-weight:700;border:0;background:none;color:var(--grey);min-height:24px;padding:0 8px;cursor:pointer}
+.hid{display:flex;flex-wrap:wrap;align-items:center;gap:4px 6px;margin:6px 0 2px;font-size:11px;color:var(--sub)}
+.hid button{font:inherit;font-size:11px;font-weight:700;border:1px solid var(--line);border-radius:99px;background:var(--card);color:var(--ink);min-height:28px;padding:0 10px;cursor:pointer}
+.gs small{color:var(--grey);font-weight:400;margin-left:4px}
+.gr.it{border-bottom:1px solid var(--line)}
+.tr .wk{grid-row:1;background:light-dark(#f6efe6,#241c18)}
+.tr .tc{grid-row:1;background:light-dark(#fff1c2,#3a2f12)}
+.gb{grid-row:1;z-index:1;height:14px;align-self:center;border-radius:7px;background:var(--red);display:flex;align-items:center;overflow:hidden;font-size:10px;font-weight:700;color:#fff;padding:0 4px;white-space:nowrap}
+.gb.up{background:var(--blue)}
+.gt{grid-row:1;z-index:1;align-self:center;font-size:10px;font-weight:700;color:var(--sub);padding-left:3px;white-space:nowrap;overflow:hidden}
+.gb.fl{background:var(--mus);color:#1d1613}
+.gb.ol{border-top-left-radius:0;border-bottom-left-radius:0}
+.gb.or{border-top-right-radius:0;border-bottom-right-radius:0}
+.gb.fr{-webkit-mask-image:linear-gradient(90deg,#000 55%,transparent);mask-image:linear-gradient(90deg,#000 55%,transparent)}
+.gb.fs{-webkit-mask-image:linear-gradient(90deg,transparent,#000 35%);mask-image:linear-gradient(90deg,transparent,#000 35%)}
+.gb.fs.fr{-webkit-mask-image:linear-gradient(90deg,transparent,#000 30%,#000 60%,transparent);mask-image:linear-gradient(90deg,transparent,#000 30%,#000 60%,transparent)}
+.glater{margin:4px 0 0;padding:0;list-style:none;font-size:11px;line-height:17px;color:var(--sub)}
+.glater b{color:var(--ink)}
+.legend{display:flex;flex-wrap:wrap;gap:2px 10px;font-size:11px;color:var(--sub);margin:4px 0 2px}
+.legend i{display:inline-block;width:16px;height:8px;border-radius:4px;margin-right:3px;vertical-align:middle}
+.pe{display:flex;align-items:center;gap:8px;margin:6px 0;font-size:13px;line-height:1.4;color:var(--sub)}
+.pe button{flex:none;font:inherit;font-size:13px;font-weight:700;border:2px solid var(--mus);border-radius:99px;background:var(--card);color:var(--ink);min-height:40px;padding:0 12px;cursor:pointer}
+.upd{margin:2px 0 6px;font-size:12px;color:var(--grey)}
+.sec{font-size:15px;margin:14px 0 6px}
+.sec:first-child{margin-top:4px}
+.dh{font-size:15px;margin:16px 0 6px;padding-bottom:2px;border-bottom:2px solid var(--line)}
+.dh small{font-size:12px;color:var(--grey);font-weight:400;margin-left:6px}
+.chosen{display:flex;flex-wrap:wrap;gap:6px}
+.pk{display:flex;align-items:stretch;background:var(--card);border:2px solid var(--line);border-radius:10px;overflow:hidden}
+.pk[aria-current=true]{border-color:var(--red);box-shadow:inset 0 0 0 1px var(--red)}
+.pk .ps{flex:1;font:inherit;font-size:14px;text-align:left;border:0;background:none;color:var(--ink);min-height:44px;padding:4px 8px;cursor:pointer}
+.pk .ps small{color:var(--grey);font-size:12px;margin-left:4px}
+.pk .pf{flex:none;width:44px;border:0;border-left:1px solid var(--line);background:none;font-size:20px;color:var(--mus);cursor:pointer}
+.cs{display:inline-flex;align-items:stretch;border:2px solid var(--mus);border-radius:99px;background:var(--card);overflow:hidden}
+.cs button{font:inherit;font-size:14px;border:0;background:none;color:var(--ink);min-height:40px;padding:0 6px 0 12px;cursor:pointer}
+.cs button small{color:var(--grey);margin-left:4px}
+.cs button+button{padding:0 12px 0 8px;color:var(--grey);border-left:1px solid var(--line)}
+footer{max-width:880px;margin:0 auto;padding:16px;font-size:13px;color:var(--sub);border-top:1px solid var(--line)}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div id="pin">
+<div class="ph"><h1 class="vh">新メニューサーチ</h1>
+<a href="#fav" data-tab="fav" aria-label="お気に入り" title="お気に入り">★</a><a href="#food" data-tab="food">飲食店</a><a href="#conbini" data-tab="conbini">コンビニ</a><a href="#nagoya" data-tab="nagoya" aria-label="名古屋駅周辺">名古屋</a><a href="#end" data-tab="end" aria-label="終了予定">終了</a><a href="#start" data-tab="start" aria-label="開始予定">開始</a>
+<a href="#list" data-tab="list">一覧</a></div>
+<div id="gantt"></div>
+</div>
+<main>
+<p class="upd" id="upd"></p>
+<section id="fav" aria-label="お気に入り" hidden></section>
+<section id="food" aria-label="飲食店" hidden>
+<p class="note">店名を押すと、その店の2週間が上に出ます。☆を押すと★お気に入りに入ります。</p>
+<input type="search" id="pq" placeholder="店名でさがす" aria-label="飲食店を店名でさがす">
+<div class="grid" id="pkFood"></div>
+<p class="note" id="missing"></p>
+</section>
+<section id="conbini" aria-label="コンビニ" hidden>
+<p class="note">店名を押すと、その店の2週間が上に出ます。☆を押すと★お気に入りに入ります。</p>
+<div class="grid" id="pkConbini"></div>
+</section>
+<section id="nagoya" aria-label="名古屋駅周辺" hidden>
+<p class="note">名古屋駅周辺の店、駅ビル、地下街です。店名を押すと、その店の2週間が上に出ます。☆を押すと★お気に入りに入ります。</p>
+<div class="grid" id="pkNagoya"></div>
+<p class="note" id="missingN"></p>
+</section>
+<section id="end" aria-label="終了予定" hidden>
+<p class="note">今日から2週間のうちに終わる予定の限定メニューやキャンペーンです。「ごろ」は終わりの日がはっきりしないものです。</p>
+<div class="row" id="wScopeE"></div>
+<div class="row" id="wKindE"></div>
+<div id="eList"></div>
+</section>
+<section id="start" aria-label="開始予定" hidden>
+<p class="note">今日から2週間のうちに始まる予定の限定メニューやキャンペーンです。</p>
+<div class="row" id="wScopeS"></div>
+<div class="row" id="wKindS"></div>
+<div id="sList"></div>
+</section>
+<section id="list" aria-label="一覧" hidden>
+<input type="search" id="q" placeholder="メニュー名・店名でさがす" aria-label="メニュー名・店名でさがす">
+<div class="row" id="fFilter"></div>
+<div class="row" id="fCat"></div>
+<div class="bar"><span id="fHit"></span><label for="fSort" class="note">並び順</label><select id="fSort"><option value="new">新着順</option><option value="end">終わりが近い順</option><option value="store">店名順</option></select></div>
+<div class="list" id="fList"></div>
+</section>
+</main>
+<footer id="foot">メニューは各社の公式サイトと公式プレスリリースで確かめたものです。地域や店舗によって出ていないことがあります。</footer>
+<script>
+{
+const S = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d } catch { return d } };
+const W = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)) } catch {} };
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const okUrl = u => /^https:\/\/[^\s"'<>]+$/.test(u || '') ? u : null;
+const pad = n => String(n).padStart(2, '0');
+const now = new Date();
+const today = `${now.getFullYear()}-${pad(now.getMonth()+1)}-${pad(now.getDate())}`;
+const dnum = s => { const [y,m,d] = s.split('-').map(Number); return Date.UTC(y, m-1, d) / 864e5 };
+const diff = (a, b) => dnum(b) - dnum(a);
+const md = s => s ? `${+s.slice(5,7)}/${+s.slice(8,10)}` : '';
+const $ = id => document.getElementById(id);
+
+let D = null, hide = new Set(S('nms-hide', [])), hiddenNow = [], fav = new Set(S('nms-fav', [])), seenBefore = S('nms-seen', null);
+const st = { sel: S('nms-sel', {}), tab: 'fav', f: 'all', cat: 'all', q: '', sort: 'new', pq: '', ws: 'all', wk: 'all' };
+
+function status(x) {
+  if (x.start && x.start > today) return { k: 'soon', t: `もうすぐ ${md(x.start)}〜`, d: diff(today, x.start) };
+  if (x.end && x.end >= today && diff(today, x.end) <= 7) return { k: 'end', t: diff(today, x.end) === 0 ? '今日まで' : `終了間近 ${md(x.end)}まで`, d: diff(today, x.end) };
+  return { k: 'on', t: '発売中' };
+}
+const isNew = x => x.start && x.start <= today && diff(x.start, today) <= 7;
+const unseen = x => seenBefore && !seenBefore.includes(x.id);
+const live = x => !(x.end && x.end < today);
+
+function card(x) {
+  const s = status(x), u = okUrl(x.url);
+  const when = [x.start ? `${md(x.start)}発売` : '', x.end ? `${md(x.end)}まで` : ''].filter(Boolean).join('・');
+  const bits = [x.price ? `<b>${esc(x.price)}</b>` : '', esc(when), esc(x.endNote)].filter(Boolean).join('　');
+  return `<article class="card">
+<div class="top"><button class="sn" data-store="${esc(x.store)}">${fav.has(x.store) ? '<span class="fv">★</span> ' : ''}${esc(x.store)}</button>
+${unseen(x) ? '<span class="bd b-unseen">前回から新しい</span>' : ''}${isNew(x) ? '<span class="bd b-new">新発売</span>' : ''}<span class="bd b-${s.k}">${esc(s.t)}</span></div>
+<h3>${esc(x.name)}</h3>
+${x.desc ? `<p class="d">${esc(x.desc)}</p>` : ''}
+${bits ? `<p class="m">${bits}</p>` : ''}
+<p class="s">${u ? `<a href="${esc(u)}" target="_blank" rel="noopener">公式ページ</a>　` : ''}${esc(x.source || '')}・${md(x.checked)}確認</p>
+</article>`;
+}
+
+function sortItems(a, mode) {
+  const key = {
+    new: x => (x.start && x.start > today ? 'z' : x.start || '0'),
+    end: x => x.end || '9999',
+    store: x => x.store,
+  }[mode];
+  return a.slice().sort((p, q) => mode === 'new' ? (key(q) < key(p) ? -1 : key(q) > key(p) ? 1 : 0) : (key(p) < key(q) ? -1 : key(p) > key(q) ? 1 : 0));
+}
+
+function passFilter(x, f) {
+  if (f === 'fav') return fav.has(x.store);
+  if (f === 'soon') return status(x).k === 'soon';
+  if (f === 'end') return status(x).k === 'end';
+  if (f === 'unseen') return unseen(x);
+  if (f === 'new') return isNew(x);
+  return true;
+}
+const match = (x, q) => !q || [x.store, x.name, x.desc].join(' ').toLowerCase().includes(q.toLowerCase());
+
+function chips(el, list, cur, attr) {
+  el.innerHTML = list.map(([v, t, n]) => `<button class="chip" data-${attr}="${esc(v)}" aria-pressed="${v === cur}">${esc(t)}${n != null ? `<small>${n}</small>` : ''}</button>`).join('');
+}
+
+const catOf = x => x.group === 'conbini' ? 'コンビニ' : x.group === 'nagoya' ? '名古屋駅' : D.stores[x.store];
+function renderList() {
+  const all = D.items.filter(x => live(x));
+  const base = all.filter(x => match(x, st.q));
+  const fl = [['all','すべて'],['fav','★の店'],['new','新発売'],['soon','もうすぐ'],['end','終了間近']];
+  if (seenBefore) fl.splice(1, 0, ['unseen','前回から新しい']);
+  chips($('fFilter'), fl.map(([v,t]) => [v, t, base.filter(x => passFilter(x, v)).length]), st.f, 'f');
+  const byF = base.filter(x => passFilter(x, st.f));
+  const cats = [...new Set(Object.values(D.stores)), 'コンビニ', '名古屋駅'];
+  const storeMode = st.cat.startsWith('store:');
+  const catList = [['all','全部の種類', byF.length], ...cats.map(c => [c, c, byF.filter(x => catOf(x) === c).length])];
+  if (storeMode) catList.unshift([st.cat, st.cat.slice(6) + ' ×', null]);
+  chips($('fCat'), catList, st.cat, 'cat');
+  const shown = sortItems(byF.filter(x => st.cat === 'all' || (storeMode ? x.store === st.cat.slice(6) : catOf(x) === st.cat)), st.sort);
+  $('fHit').textContent = `${shown.length}件`;
+  $('fList').innerHTML = shown.length ? shown.map(card).join('') :
+    `<p class="empty">${st.f === 'fav' && !fav.size ? '★を付けた店がまだありません。店のタブの☆で選べます。' : '当てはまるものがありません。'}</p>`;
+  window.__rows = shown;
+}
+
+const cntOf = () => { const c = {}; for (const x of D.items) if (live(x)) c[x.store] = (c[x.store] || 0) + 1; return c; };
+const pkBtn = (s, n) => `<div class="pk" aria-current="${st.sel[kindOf(s)] === s}"><button type="button" class="ps" data-sel="${esc(s)}">${esc(s)}<small>${n}件</small></button><button type="button" class="pf" data-fav="${esc(s)}" aria-pressed="${fav.has(s)}" aria-label="${esc(s)}を${fav.has(s) ? 'お気に入りから外す' : 'お気に入りに入れる'}">${fav.has(s) ? '★' : '☆'}</button></div>`;
+function renderPick() {
+  const cnt = cntOf();
+  const fq = st.pq.toLowerCase();
+  const cats = {};
+  for (const [s, c] of Object.entries(D.stores)) if (!fq || s.toLowerCase().includes(fq) || c.includes(fq)) (cats[c] ||= []).push(s);
+  $('pkFood').innerHTML = Object.keys(cats).length ? Object.entries(cats).map(([c, ss]) => `<h4>${esc(c)}</h4>` + ss.map(s => pkBtn(s, cnt[s] || 0)).join('')).join('') : '<p class="note">見つかりませんでした。</p>';
+  $('pkConbini').innerHTML = D.conbiniStores.map(s => pkBtn(s, cnt[s] || 0)).join('');
+  // 地下街などは見出しを分ける。品名の頭にお店の名前が付いている
+  const malls = D.nagoyaMalls || [], ns = D.nagoyaStores || [];
+  const nShops = ns.filter(s => !malls.includes(s)), nMalls = ns.filter(s => malls.includes(s));
+  $('pkNagoya').innerHTML = (nMalls.length ? '<h4>お店・駅ビル</h4>' : '') + nShops.map(s => pkBtn(s, cnt[s] || 0)).join('')
+    + (nMalls.length ? '<h4>地下街など（品名の頭がお店の名前）</h4>' + nMalls.map(s => pkBtn(s, cnt[s] || 0)).join('') : '');
+}
+
+const WD = ['日','月','火','水','木','金','土'];
+const DAYS = 14;
+const addDays = (ds, n) => { const t = new Date(dnum(ds) * 864e5 + n * 864e5); return `${t.getUTCFullYear()}-${pad(t.getUTCMonth()+1)}-${pad(t.getUTCDate())}`; };
+function flyerDates(s) {
+  const m = /(\d+)\/(\d+)\s*〜\s*(\d+)\/(\d+)/.exec(s.flyerPeriod || '');
+  if (!m) return null;
+  const y0 = +D.updated.slice(0, 4), m0 = +D.updated.slice(5, 7);
+  const ymd = (mo, d) => { let y = y0; if (mo < m0 - 6) y++; if (mo > m0 + 6) y--; return `${y}-${pad(mo)}-${pad(d)}`; };
+  return [ymd(+m[1], +m[2]), ymd(+m[3], +m[4])];
+}
+// 「2027年1月上旬予定」「12月下旬まで」などから、おおよその終わりの日を出す
+function approxEnd(note) {
+  const m = /(?:(\d{4})年)?(\d{1,2})月(上旬|中旬|下旬|頃|末)/.exec(note || '');
+  if (!m || /^(?:より|から|以降|に?順次|に?発売)/.test(note.slice(m.index + m[0].length))) return null;
+  const y0 = +today.slice(0, 4), mo = +m[2];
+  let y = m[1] ? +m[1] : y0; if (!m[1] && mo < +today.slice(5, 7) - 6) y++;
+  const last = new Date(y, mo, 0).getDate();
+  const d = { '上旬': 10, '中旬': 20, '下旬': last, '末': last, '頃': last }[m[3]];
+  return `${y}-${pad(mo)}-${pad(d)}`;
+}
+function spanOf(x) {
+  const end = x.end || approxEnd(x.endNote);
+  return { start: x.start, end, approx: !x.end && !!end, open: !x.end && !end };
+}
+function gbar(sp, cls, label) {
+  const w0 = today, w1 = addDays(today, DAYS - 1);
+  const a = sp.start && sp.start > w0 ? diff(w0, sp.start) : 0;
+  const b = sp.end && sp.end < w1 ? diff(w0, sp.end) : DAYS - 1;
+  const c = ['gb', cls].filter(Boolean);
+  if (!sp.start || sp.start < w0) c.push(sp.start ? 'ol' : 'ol fs');
+  if (!sp.end || sp.end > w1) c.push('or');
+  if (sp.open || sp.approx) c.push('fr');
+  // 棒が短くて文字が入らないときは、棒のすぐ右に文字を出す
+  const need = Math.ceil(String(label || '').length * 0.36 + 0.4);
+  if (label && b - a + 1 < need && b + 1 < DAYS) return `<div class="${c.join(' ')}" style="grid-column:${a + 1}/${b + 2}"></div><div class="gt" style="grid-column:${b + 2}/${DAYS + 1}">${esc(label)}</div>`;
+  return `<div class="${c.join(' ')}" style="grid-column:${a + 1}/${b + 2}">${esc(label)}</div>`;
+}
+function track(inner) {
+  let bg = '';
+  for (let i = 0; i < DAYS; i++) {
+    const wd = new Date(dnum(addDays(today, i)) * 864e5).getUTCDay();
+    if (i === 0) bg += `<div class="tc" style="grid-column:1/2"></div>`;
+    else if (wd === 0 || wd === 6) bg += `<div class="wk" style="grid-column:${i + 1}/${i + 2}"></div>`;
+  }
+  return `<div class="tr">${bg}${inner}</div>`;
+}
+const jun = e => ({ 10: '上旬', 20: '中旬' })[+e.slice(8)] || '下旬';
+function spanText(sp) {
+  const a = sp.start ? (sp.start > today ? `${md(sp.start)}から` : `${md(sp.start)}〜`) : '前から販売中';
+  const b = sp.end ? (sp.approx ? `${+sp.end.slice(5, 7)}月${jun(sp.end)}ごろまで` : `${md(sp.end)}まで`) : '終わり未定';
+  return `${a}・${b}`;
+}
+function barLabel(sp) {
+  if (sp.start && sp.start > today) return `${md(sp.start)}〜`;
+  const e = !sp.end ? '' : sp.approx ? `${+sp.end.slice(5, 7)}月${jun(sp.end)}` : md(sp.end);
+  // 販売中のものは、始まった日も出す（わからないときは終わりだけ）
+  if (sp.start) return `${md(sp.start)}〜${e}`;
+  return e ? `〜${e}` : '';
+}
+// 今日から2週間のうちに終わる・始まるもの
+const kindOf = n => n in D.stores ? 'food' : D.conbiniStores.includes(n) ? 'conbini' : (D.nagoyaStores || []).includes(n) ? 'nagoya' : '';
+const KORD = { food: 0, conbini: 1, nagoya: 2 };
+const winEnd = () => addDays(today, DAYS - 1);
+const endKey = x => { const e = spanOf(x).end; return e && e >= today && e <= winEnd() ? e : null; };
+const startKey = x => x.start && x.start >= today && x.start <= winEnd() ? x.start : null;
+function winItems(tab, scope = st.ws, kind = st.wk) {
+  const key = tab === 'end' ? endKey : startKey;
+  return D.items.filter(x => live(x) && key(x) && (scope === 'all' || fav.has(x.store)) && (kind === 'all' || x.group === kind))
+    .sort((a, b) => key(a) < key(b) ? -1 : key(a) > key(b) ? 1 : (spanOf(a).approx - spanOf(b).approx) || (a.store < b.store ? -1 : 1));
+}
+function renderWin(tab) {
+  const E = tab === 'end', sfx = E ? 'E' : 'S';
+  const n = (sc, k) => winItems(tab, sc, k).length;
+  chips($('wScope' + sfx), [['all', '全部の店', n('all', st.wk)], ['fav', '★の店', n('fav', st.wk)]], st.ws, 'ws');
+  chips($('wKind' + sfx), [['all', '全部の種類', n(st.ws, 'all')], ['food', '飲食店', n(st.ws, 'food')], ['conbini', 'コンビニ', n(st.ws, 'conbini')], ['nagoya', '名古屋駅', n(st.ws, 'nagoya')]], st.wk, 'wk');
+  const its = winItems(tab), key = E ? endKey : startKey;
+  let h = '', cur = '';
+  for (const x of its) {
+    const k = key(x), sp = spanOf(x);
+    const label = E && sp.approx ? `${+k.slice(5, 7)}月${jun(k)}ごろまで` : `${k === today ? `今日（${md(k)}）` : `${md(k)}（${WD[new Date(dnum(k) * 864e5).getUTCDay()]}）`}${E ? 'まで' : 'から'}`;
+    if (label !== cur) { if (cur) h += '</div>'; cur = label; h += `<h3 class="dh">${esc(label)}<small>${its.filter(y => key(y) === k && (!E || spanOf(y).approx === sp.approx)).length}件</small></h3><div class="list">`; }
+    h += card(x);
+  }
+  if (cur) h += '</div>';
+  $(E ? 'eList' : 'sList').innerHTML = h || `<p class="empty">${st.ws === 'fav' && !fav.size ? '★を付けた店がまだありません。店のタブの☆で選べます。' : `今日から2週間のうちに${E ? '終わる' : '始まる'}予定のものは、いまの絞り込みではありません。`}</p>`;
+}
+
+function renderCal() {
+  const w1 = winEnd();
+  // 一覧タブではカレンダーを出さない（タブの帯だけ残す）
+  const off = st.tab === 'list';
+  $('gantt').hidden = off;
+  $('pin').classList.toggle('full', st.tab === 'fav');
+  if (off) { $('gantt').innerHTML = ''; return; }
+  // たたんでいるときは、ひらくボタンだけ（★タブではたたまない）
+  if (folded && st.tab !== 'fav') { $('gantt').innerHTML = '<button type="button" id="fold" class="unfold" aria-expanded="false">▼ カレンダーをひらく</button>'; return; }
+  let groups = [], later = [], empty = '';
+  hiddenNow = [];
+  const what = { food: '飲食店', conbini: 'コンビニ', nagoya: '名古屋駅周辺の店' }[st.tab];
+  const thing = { food: '限定メニュー', conbini: 'キャンペーン', nagoya: '限定メニューや催し' }[st.tab];
+  if (st.tab === 'end' || st.tab === 'start') {
+    const by = new Map();
+    for (const x of winItems(st.tab)) { if (!by.has(x.store)) by.set(x.store, []); by.get(x.store).push(x); }
+    groups = [...by];
+    empty = `今日から2週間のうちに${st.tab === 'end' ? '終わる' : '始まる'}予定のものは、いまの絞り込みではありません。`;
+    $('gantt').setAttribute('aria-label', `今日から2週間のうちに${st.tab === 'end' ? '終わる' : '始まる'}予定のもの`);
+  } else if (st.tab === 'fav') {
+    const all = [...fav].filter(kindOf).sort((p, q) => KORD[kindOf(p)] - KORD[kindOf(q)]);
+    // ★タブで隠した店は出さない（★はそのまま）
+    hiddenNow = all.filter(s => hide.has(s));
+    for (const store of all.filter(s => !hide.has(s))) {
+      const its = [];
+      for (const x of D.items) if (x.store === store && live(x)) (x.start && x.start > w1 ? later : its).push(x);
+      groups.push([store, its]);
+    }
+    empty = '★を付けた店がまだありません。飲食店・コンビニ・名古屋のタブで☆を押すと、その店の季節メニューがここに今日から2週間の横棒で並びます。';
+    $('gantt').setAttribute('aria-label', '★の店の、今日から2週間の限定メニューとキャンペーン');
+  } else {
+    const store = st.sel[st.tab];
+    if (store && kindOf(store) === st.tab) {
+      const its = [];
+      for (const x of D.items) if (x.store === store && live(x)) (x.start && x.start > w1 ? later : its).push(x);
+      groups.push([store, its]);
+    }
+    empty = `下の${what}の名前を押すと、その店の${thing}の期間がここに今日から2週間の横棒で出ます。`;
+    $('gantt').setAttribute('aria-label', `${store || what}の、今日から2週間の${thing}`);
+  }
+  const hidLine = hiddenNow.length ? `<div class="hid">隠している店：${hiddenNow.map(s => `<button type="button" data-unhide="${esc(s)}" aria-label="${esc(s)}をまた出す">${esc(s)} ＋</button>`).join('')}${hiddenNow.length > 1 ? '<button type="button" data-unhide="*">全部出す</button>' : ''}</div>` : '';
+  if (!groups.length) { $('gantt').innerHTML = hiddenNow.length ? `<p class="pe">★の店をすべて隠しています。</p>${hidLine}` : `<p class="pe">${esc(empty)}</p>`; return; }
+  let ax = '';
+  for (let i = 0; i < DAYS; i++) {
+    const ds = addDays(today, i), wd = new Date(dnum(ds) * 864e5).getUTCDay();
+    ax += `<div class="${i === 0 ? 'td' : wd === 0 ? 'sun' : wd === 6 ? 'sat' : ''}" aria-label="${md(ds)}（${WD[wd]}）">${+ds.slice(8, 10)}</div>`;
+  }
+  const m0 = +today.slice(5, 7), m1 = +w1.slice(5, 7);
+  let body = '';
+  for (const [store, list] of groups) {
+    const its = list.map(x => ({ x, sp: spanOf(x) }));
+    its.sort((p, q) => (p.sp.start || '0') < (q.sp.start || '0') ? -1 : (p.sp.start || '0') > (q.sp.start || '0') ? 1 : (p.sp.end || '9') < (q.sp.end || '9') ? -1 : 1);
+    let rows = '', n = 0;
+    for (const { x, sp } of its) {
+      if (sp.end && sp.end < today) continue;
+      const u = okUrl(x.url), up = sp.start && sp.start > today;
+      const tip = `${x.name}　${spanText(sp)}${x.price ? '　' + x.price : ''}`;
+      const lb = u ? `<a class="lb" href="${esc(u)}" target="_blank" rel="noopener">${esc(x.name)}</a>` : `<span class="lb">${esc(x.name)}</span>`;
+      rows += `<div class="gr it" title="${esc(tip)}" aria-label="${esc(tip)}">${lb}${track(gbar(sp, up ? 'up' : '', barLabel(sp)))}</div>`;
+      n++;
+    }
+    if (!n) rows = `<div class="gr it"><span class="lb no">この2週間はなし</span>${track('')}</div>`;
+    body += `<div class="gs">${esc(store)}<small>${n}件</small>${st.tab === 'fav' ? `<button type="button" class="hb" data-hide="${esc(store)}" aria-label="${esc(store)}を★タブで隠す">隠す</button>` : ''}</div>${rows}`;
+  }
+  if (later.length) body += `<ul class="glater">${later.map(x => `<li>${md(x.start)}から　<b>${esc(x.store)}</b> ${esc(x.name)}</li>`).join('')}</ul>`;
+  body += hidLine;
+  body += '<div class="legend"><span><i style="background:var(--red)"></i>販売中</span><span><i style="background:var(--blue)"></i>これから</span><span><i style="background:linear-gradient(90deg,var(--red) 40%,transparent)"></i>終わりがはっきりしない</span></div>';
+  $('gantt').innerHTML = `<div class="gr ax"><span class="lb">${m0 === m1 ? m0 + '月' : `${m0}月〜${m1}月`}${st.tab === 'fav' ? '' : '<button type="button" id="fold" aria-expanded="true" aria-label="カレンダーをたたむ">▲</button>'}</span><div class="tr">${ax}</div></div><div class="gbody">${body}</div>`;
+}
+
+function renderStats() {
+  $('upd').textContent = `${md(D.updated)}更新・${Object.keys(D.stores).length}店の季節・期間限定メニュー、コンビニのキャンペーン、名古屋駅周辺${(D.nagoyaStores || []).length}か所（地下街を含む）の限定メニューや催し`;
+  const miss = (ms, el) => { $(el).textContent = ms.length ? '公式で見つからなかった店：' + ms.map(m => `${m.store}（${m.reason}）`).join('、') : ''; };
+  const zs = D.zakkaStores || [];
+  miss((D.missing || []).filter(m => !zs.includes(m.store) && m.group !== 'nagoya'), 'missing');
+  miss((D.missing || []).filter(m => m.group === 'nagoya'), 'missingN');
+}
+
+function render() {
+  for (const a of document.querySelectorAll('.ph a')) a.setAttribute('aria-current', a.dataset.tab === st.tab ? 'page' : 'false');
+  for (const id of ['fav', 'food', 'conbini', 'nagoya', 'end', 'start', 'list']) $(id).hidden = id !== st.tab;
+  renderPick(); renderList(); renderWin('end'); renderWin('start'); renderCal();
+}
+
+function route() {
+  const h = location.hash.slice(1);
+  st.tab = ['fav', 'food', 'conbini', 'nagoya', 'end', 'start', 'list'].includes(h) ? h : 'fav';
+  render();
+}
+
+document.addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  const d = b.dataset;
+  if (b.id === 'fold') { setFold(!folded); return; }
+  if (d.hide || d.unhide) {
+    if (d.hide) hide.add(d.hide); else if (d.unhide === '*') hide.clear(); else hide.delete(d.unhide);
+    W('nms-hide', [...hide]); renderCal(); return;
+  }
+  if (d.ws || d.wk) { if (d.ws) st.ws = d.ws; if (d.wk) st.wk = d.wk; renderWin('end'); renderWin('start'); renderCal(); }
+  else if (d.f) { st.f = d.f; renderList(); }
+  else if (d.cat) { st.cat = d.cat.startsWith('store:') && st.cat === d.cat ? 'all' : d.cat; renderList(); }
+  else if (d.sel) { st.sel[kindOf(d.sel)] = d.sel; W('nms-sel', st.sel); renderPick(); renderCal(); }
+  else if (d.store) {
+    st.cat = 'store:' + d.store; st.f = 'all';
+    if (location.hash !== '#list') location.hash = 'list'; else renderList();
+    $('list').scrollIntoView();
+  }
+  else if (d.fav) { if (fav.has(d.fav)) fav.delete(d.fav); else { fav.add(d.fav); st.sel[kindOf(d.fav)] = d.fav; W('nms-sel', st.sel); } W('nms-fav', [...fav]); renderPick(); renderList(); renderWin('end'); renderWin('start'); renderCal(); }
+});
+let folded = !!S('nms-fold', false);
+function setFold(f) { folded = f; W('nms-fold', f); if (D) renderCal(); }
+const pinH = () => document.documentElement.style.setProperty('--pinh', $('pin').offsetHeight + 'px');
+if ('ResizeObserver' in window) new ResizeObserver(pinH).observe($('pin')); else addEventListener('resize', pinH);
+$('q').addEventListener('input', e => { st.q = e.target.value.trim(); renderList(); });
+$('pq').addEventListener('input', e => { st.pq = e.target.value.trim(); renderPick(); });
+$('fSort').addEventListener('change', e => { st.sort = e.target.value; renderList(); });
+addEventListener('hashchange', route);
+addEventListener('claude:export', e => e.detail.setRows('#fList', (window.__rows || []).map(x => ({店: x.store, メニュー: x.name, 説明: x.desc || '', 価格: x.price || '', 発売: x.start || '', 終了: x.end || x.endNote || '', 公式ページ: x.url}))));
+
+fetch('data.json', { cache: 'no-cache' }).then(r => { if (!r.ok) throw r.status; return r.json(); }).then(d => {
+  D = d;
+  renderStats(); route();
+  // 今回見た分を覚えておき、次に開いたとき「前回から新しい」を出す
+  setTimeout(() => W('nms-seen', D.items.map(x => x.id)), 1500);
+}).catch(() => {
+  $('fList').innerHTML = '<p class="empty">データを読み込めませんでした。通信できる場所でもう一度開いてください。</p>';
+});
+
+if ('serviceWorker' in navigator && location.hostname.endsWith('github.io')) {
+  navigator.serviceWorker.register('sw.js').catch(() => {});
+}
+}
+</script>
+</body>
+</html>
