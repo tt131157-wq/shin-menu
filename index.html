@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#c8261c">
 <title>新メニューサーチ</title>
-<meta name="claude:search" content="よく行く飲食店・カフェの季節限定や期間限定メニューとコンビニのキャンペーンを一か所で見られるスマホ向けアプリ。画面の上に、星を付けた店の限定メニューの期間を今日から2週間の横棒グラフ（ガントチャート）で常に表示し、名古屋駅周辺の店と駅ビルの限定メニュー・催しも載せる。最初の★タブは星を付けた店のカレンダーだけ。飲食店・コンビニ・名古屋の各タブは店を選ぶ所と、押した1店のカレンダー。2週間以内に終わる予定・始まる予定だけを集めたタブもある。メニューとキャンペーンは一覧タブにまとめ、店や種類で絞り込み、発売中・もうすぐ・終了間近の目印で見分ける。赤い帯のタブと白いカードの一覧。新商品チェッカー、限定メニュー一覧。">
+<meta name="claude:search" content="よく行く飲食店・カフェの季節限定や期間限定メニューとコンビニのキャンペーンを一か所で見られるスマホ向けアプリ。画面の上に、星を付けた店の限定メニューの期間を今日から2週間の横棒グラフ（ガントチャート）で常に表示する。最初の★タブは星を付けた店のカレンダーだけ。飲食店・コンビニの各タブは店を選ぶ所と、押した1店のカレンダー。2週間以内に終わる予定・始まる予定だけを集めたタブもある。丸の内タブには、丸の内・伏見の平日のキッチンカー、新しくできた店、昼の店を地図リンク付きで載せる。メニューとキャンペーンは一覧タブにまとめ、店や種類で絞り込み、発売中・もうすぐ・終了間近の目印で見分ける。赤い帯のタブと白いカードの一覧。新商品チェッカー、限定メニュー一覧。">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -132,6 +132,19 @@ a.lb{text-decoration:none}
 .cs button{font:inherit;font-size:14px;border:0;background:none;color:var(--ink);min-height:40px;padding:0 6px 0 12px;cursor:pointer}
 .cs button small{color:var(--grey);margin-left:4px}
 .cs button+button{padding:0 12px 0 8px;color:var(--grey);border-left:1px solid var(--line)}
+.mw{display:grid;gap:10px;margin-top:6px}
+@media(min-width:700px){.mw{grid-template-columns:1fr 1fr}}
+.kc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.kc h3{margin:0;font-size:17px}
+.kc .k{margin:2px 0 6px;font-size:13px;color:var(--sub)}
+.kc ol{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.kc li{display:grid;grid-template-columns:2.2em 1fr;gap:6px;font-size:14px;padding:4px 6px;border-radius:8px}
+.kc li b{color:var(--red)}
+.kc li.td{background:light-dark(#fff1c2,#3a2f12)}
+.kc li.no{color:var(--grey)}
+.kc .s{margin:6px 0 0;font-size:12px;color:var(--grey)}
+.kc .s a{font-size:14px;font-weight:700}
+.mn{margin:6px 0 0;padding-left:1.2em;font-size:14px;color:var(--sub)}
 footer{max-width:880px;margin:0 auto;padding:16px;font-size:13px;color:var(--sub);border-top:1px solid var(--line)}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 </style>
@@ -139,7 +152,7 @@ footer{max-width:880px;margin:0 auto;padding:16px;font-size:13px;color:var(--sub
 <body>
 <div id="pin">
 <div class="ph"><h1 class="vh">新メニューサーチ</h1>
-<a href="#fav" data-tab="fav" aria-label="お気に入り" title="お気に入り">★</a><a href="#food" data-tab="food">飲食店</a><a href="#conbini" data-tab="conbini">コンビニ</a><a href="#nagoya" data-tab="nagoya" aria-label="名古屋駅周辺">名古屋</a><a href="#end" data-tab="end" aria-label="終了予定">終了</a><a href="#start" data-tab="start" aria-label="開始予定">開始</a>
+<a href="#fav" data-tab="fav" aria-label="お気に入り" title="お気に入り">★</a><a href="#food" data-tab="food">飲食店</a><a href="#conbini" data-tab="conbini">コンビニ</a><a href="#maru" data-tab="maru" aria-label="丸の内・伏見">丸の内</a><a href="#end" data-tab="end" aria-label="終了予定">終了</a><a href="#start" data-tab="start" aria-label="開始予定">開始</a>
 <a href="#list" data-tab="list">一覧</a></div>
 <div id="gantt"></div>
 </div>
@@ -156,10 +169,12 @@ footer{max-width:880px;margin:0 auto;padding:16px;font-size:13px;color:var(--sub
 <p class="note">店名を押すと、その店の2週間が上に出ます。☆を押すと★お気に入りに入ります。</p>
 <div class="grid" id="pkConbini"></div>
 </section>
-<section id="nagoya" aria-label="名古屋駅周辺" hidden>
-<p class="note">名古屋駅周辺の店、駅ビル、地下街です。店名を押すと、その店の2週間が上に出ます。☆を押すと★お気に入りに入ります。</p>
-<div class="grid" id="pkNagoya"></div>
-<p class="note" id="missingN"></p>
+<section id="maru" aria-label="丸の内・伏見" hidden>
+<p class="note">伏見駅・丸の内駅から歩いて行ける辺りの、平日のキッチンカー、新しくできた店、昼の店です。昼の予算は食べログの目安です。</p>
+<div class="row" id="mView"></div>
+<div id="mBody"></div>
+<ul class="mn" id="mNotes"></ul>
+<p class="note" id="mSrc"></p>
 </section>
 <section id="end" aria-label="終了予定" hidden>
 <p class="note">今日から2週間のうちに終わる予定の限定メニューやキャンペーンです。「ごろ」は終わりの日がはっきりしないものです。</p>
@@ -197,7 +212,7 @@ const md = s => s ? `${+s.slice(5,7)}/${+s.slice(8,10)}` : '';
 const $ = id => document.getElementById(id);
 
 let D = null, hide = new Set(S('nms-hide', [])), hiddenNow = [], fav = new Set(S('nms-fav', [])), seenBefore = S('nms-seen', null);
-const st = { sel: S('nms-sel', {}), tab: 'fav', f: 'all', cat: 'all', q: '', sort: 'new', pq: '', ws: 'all', wk: 'all' };
+const st = { mv: 'car', sel: S('nms-sel', {}), tab: 'fav', f: 'all', cat: 'all', q: '', sort: 'new', pq: '', ws: 'all', wk: 'all' };
 
 function status(x) {
   if (x.start && x.start > today) return { k: 'soon', t: `もうすぐ ${md(x.start)}〜`, d: diff(today, x.start) };
@@ -245,7 +260,7 @@ function chips(el, list, cur, attr) {
   el.innerHTML = list.map(([v, t, n]) => `<button class="chip" data-${attr}="${esc(v)}" aria-pressed="${v === cur}">${esc(t)}${n != null ? `<small>${n}</small>` : ''}</button>`).join('');
 }
 
-const catOf = x => x.group === 'conbini' ? 'コンビニ' : x.group === 'nagoya' ? '名古屋駅' : D.stores[x.store];
+const catOf = x => x.group === 'conbini' ? 'コンビニ' : D.stores[x.store];
 function renderList() {
   const all = D.items.filter(x => live(x));
   const base = all.filter(x => match(x, st.q));
@@ -253,7 +268,7 @@ function renderList() {
   if (seenBefore) fl.splice(1, 0, ['unseen','前回から新しい']);
   chips($('fFilter'), fl.map(([v,t]) => [v, t, base.filter(x => passFilter(x, v)).length]), st.f, 'f');
   const byF = base.filter(x => passFilter(x, st.f));
-  const cats = [...new Set(Object.values(D.stores)), 'コンビニ', '名古屋駅'];
+  const cats = [...new Set(Object.values(D.stores)), 'コンビニ'];
   const storeMode = st.cat.startsWith('store:');
   const catList = [['all','全部の種類', byF.length], ...cats.map(c => [c, c, byF.filter(x => catOf(x) === c).length])];
   if (storeMode) catList.unshift([st.cat, st.cat.slice(6) + ' ×', null]);
@@ -274,11 +289,6 @@ function renderPick() {
   for (const [s, c] of Object.entries(D.stores)) if (!fq || s.toLowerCase().includes(fq) || c.includes(fq)) (cats[c] ||= []).push(s);
   $('pkFood').innerHTML = Object.keys(cats).length ? Object.entries(cats).map(([c, ss]) => `<h4>${esc(c)}</h4>` + ss.map(s => pkBtn(s, cnt[s] || 0)).join('')).join('') : '<p class="note">見つかりませんでした。</p>';
   $('pkConbini').innerHTML = D.conbiniStores.map(s => pkBtn(s, cnt[s] || 0)).join('');
-  // 地下街などは見出しを分ける。品名の頭にお店の名前が付いている
-  const malls = D.nagoyaMalls || [], ns = D.nagoyaStores || [];
-  const nShops = ns.filter(s => !malls.includes(s)), nMalls = ns.filter(s => malls.includes(s));
-  $('pkNagoya').innerHTML = (nMalls.length ? '<h4>お店・駅ビル</h4>' : '') + nShops.map(s => pkBtn(s, cnt[s] || 0)).join('')
-    + (nMalls.length ? '<h4>地下街など（品名の頭がお店の名前）</h4>' + nMalls.map(s => pkBtn(s, cnt[s] || 0)).join('') : '');
 }
 
 const WD = ['日','月','火','水','木','金','土'];
@@ -341,8 +351,8 @@ function barLabel(sp) {
   return e ? `〜${e}` : '';
 }
 // 今日から2週間のうちに終わる・始まるもの
-const kindOf = n => n in D.stores ? 'food' : D.conbiniStores.includes(n) ? 'conbini' : (D.nagoyaStores || []).includes(n) ? 'nagoya' : '';
-const KORD = { food: 0, conbini: 1, nagoya: 2 };
+const kindOf = n => n in D.stores ? 'food' : D.conbiniStores.includes(n) ? 'conbini' : '';
+const KORD = { food: 0, conbini: 1 };
 const winEnd = () => addDays(today, DAYS - 1);
 const endKey = x => { const e = spanOf(x).end; return e && e >= today && e <= winEnd() ? e : null; };
 const startKey = x => x.start && x.start >= today && x.start <= winEnd() ? x.start : null;
@@ -355,7 +365,7 @@ function renderWin(tab) {
   const E = tab === 'end', sfx = E ? 'E' : 'S';
   const n = (sc, k) => winItems(tab, sc, k).length;
   chips($('wScope' + sfx), [['all', '全部の店', n('all', st.wk)], ['fav', '★の店', n('fav', st.wk)]], st.ws, 'ws');
-  chips($('wKind' + sfx), [['all', '全部の種類', n(st.ws, 'all')], ['food', '飲食店', n(st.ws, 'food')], ['conbini', 'コンビニ', n(st.ws, 'conbini')], ['nagoya', '名古屋駅', n(st.ws, 'nagoya')]], st.wk, 'wk');
+  chips($('wKind' + sfx), [['all', '全部の種類', n(st.ws, 'all')], ['food', '飲食店', n(st.ws, 'food')], ['conbini', 'コンビニ', n(st.ws, 'conbini')]], st.wk, 'wk');
   const its = winItems(tab), key = E ? endKey : startKey;
   let h = '', cur = '';
   for (const x of its) {
@@ -371,7 +381,7 @@ function renderWin(tab) {
 function renderCal() {
   const w1 = winEnd();
   // 一覧タブではカレンダーを出さない（タブの帯だけ残す）
-  const off = st.tab === 'list';
+  const off = st.tab === 'list' || st.tab === 'maru';
   $('gantt').hidden = off;
   $('pin').classList.toggle('full', st.tab === 'fav');
   if (off) { $('gantt').innerHTML = ''; return; }
@@ -379,8 +389,8 @@ function renderCal() {
   if (folded && st.tab !== 'fav') { $('gantt').innerHTML = '<button type="button" id="fold" class="unfold" aria-expanded="false">▼ カレンダーをひらく</button>'; return; }
   let groups = [], later = [], empty = '';
   hiddenNow = [];
-  const what = { food: '飲食店', conbini: 'コンビニ', nagoya: '名古屋駅周辺の店' }[st.tab];
-  const thing = { food: '限定メニュー', conbini: 'キャンペーン', nagoya: '限定メニューや催し' }[st.tab];
+  const what = { food: '飲食店', conbini: 'コンビニ' }[st.tab];
+  const thing = { food: '限定メニュー', conbini: 'キャンペーン' }[st.tab];
   if (st.tab === 'end' || st.tab === 'start') {
     const by = new Map();
     for (const x of winItems(st.tab)) { if (!by.has(x.store)) by.set(x.store, []); by.get(x.store).push(x); }
@@ -396,7 +406,7 @@ function renderCal() {
       for (const x of D.items) if (x.store === store && live(x)) (x.start && x.start > w1 ? later : its).push(x);
       groups.push([store, its]);
     }
-    empty = '★を付けた店がまだありません。飲食店・コンビニ・名古屋のタブで☆を押すと、その店の季節メニューがここに今日から2週間の横棒で並びます。';
+    empty = '★を付けた店がまだありません。飲食店・コンビニのタブで☆を押すと、その店の季節メニューがここに今日から2週間の横棒で並びます。';
     $('gantt').setAttribute('aria-label', '★の店の、今日から2週間の限定メニューとキャンペーン');
   } else {
     const store = st.sel[st.tab];
@@ -438,23 +448,52 @@ function renderCal() {
   $('gantt').innerHTML = `<div class="gr ax"><span class="lb">${m0 === m1 ? m0 + '月' : `${m0}月〜${m1}月`}${st.tab === 'fav' ? '' : '<button type="button" id="fold" aria-expanded="true" aria-label="カレンダーをたたむ">▲</button>'}</span><div class="tr">${ax}</div></div><div class="gbody">${body}</div>`;
 }
 
+// 丸の内・伏見タブ（キッチンカー・新店・昼の店）
+function renderMaru() {
+  const M = D.marunouchi;
+  if (!M) { $('mBody').innerHTML = '<p class="empty">まだデータがありません。</p>'; return; }
+  const cars = M.kitchenCars || [], shops = (M.newShops || []).slice().sort((a, b) => a.opened < b.opened ? 1 : -1), lunch = M.lunch || [];
+  chips($('mView'), [['car', 'キッチンカー', cars.length], ['new', '新店', shops.length], ['lunch', '昼の店', lunch.length]], st.mv, 'mv');
+  const wd = WD[new Date(dnum(today) * 864e5).getUTCDay()];
+  const map = q => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`;
+  const link = (u, t) => okUrl(u) ? `<a href="${esc(okUrl(u))}" target="_blank" rel="noopener">${esc(t)}</a>` : esc(t);
+  let h = '';
+  if (st.mv === 'car') {
+    h = cars.map(c => `<article class="kc"><h3>${esc(c.place)}</h3><p class="k">${esc(c.area)}・${esc(c.hours)}</p><ol>${['月','火','水','木','金'].map(w => {
+      const l = (c.days || {})[w] || [];
+      return `<li class="${w === wd ? 'td' : ''}${l.length ? '' : ' no'}"><b>${w}</b><span>${l.length ? l.map(x => `${esc(x.shop)}：${esc(x.menu)}`).join('<br>') : 'なし'}${w === wd ? '　<small>（今日）</small>' : ''}</span></li>`;
+    }).join('')}</ol>${c.note ? `<p class="k">${esc(c.note)}</p>` : ''}<p class="s">${link(map(c.place + ' 名古屋'), '地図')}　${link(c.url, '出店予定表')}　${md(c.checked)}確認</p></article>`).join('');
+    h = `<div class="mw">${h}</div>`;
+  } else {
+    const list = st.mv === 'new' ? shops : lunch;
+    h = '<div class="list">' + list.map(x => {
+      const fresh = x.opened && diff(x.opened, today) <= 31;
+      const bits = [x.lunch ? `昼 <b>${esc(x.lunch)}</b>` : '', x.closed ? `休み：${esc(x.closed)}` : ''].filter(Boolean).join('　');
+      return `<article class="card"><div class="top"><span class="sn">${esc(x.genre)}</span>${x.opened ? `${fresh ? '<span class="bd b-new">新店</span>' : ''}<span class="bd b-on">${md(x.opened)}オープン</span>` : ''}</div>
+<h3>${link(x.url, x.name)}</h3><p class="d">${esc(x.dist)}</p>${bits ? `<p class="m">${bits}</p>` : ''}<p class="s">${link(map(x.name + ' 名古屋市中区'), '地図')}${x.url ? '　' + link(x.url, '食べログ') : ''}</p></article>`;
+    }).join('') + '</div>';
+  }
+  $('mBody').innerHTML = h;
+  $('mNotes').innerHTML = (M.notes || []).map(n => `<li>${esc(n)}</li>`).join('');
+  $('mSrc').innerHTML = `${md(M.checked)}確認。情報元：` + (M.sources || []).map(s => link(s.url, s.name)).join('、');
+}
+
 function renderStats() {
-  $('upd').textContent = `${md(D.updated)}更新・${Object.keys(D.stores).length}店の季節・期間限定メニュー、コンビニのキャンペーン、名古屋駅周辺${(D.nagoyaStores || []).length}か所（地下街を含む）の限定メニューや催し`;
+  $('upd').textContent = `${md(D.updated)}更新・${Object.keys(D.stores).length}店の季節・期間限定メニューとコンビニのキャンペーン`;
   const miss = (ms, el) => { $(el).textContent = ms.length ? '公式で見つからなかった店：' + ms.map(m => `${m.store}（${m.reason}）`).join('、') : ''; };
   const zs = D.zakkaStores || [];
   miss((D.missing || []).filter(m => !zs.includes(m.store) && m.group !== 'nagoya'), 'missing');
-  miss((D.missing || []).filter(m => m.group === 'nagoya'), 'missingN');
 }
 
 function render() {
   for (const a of document.querySelectorAll('.ph a')) a.setAttribute('aria-current', a.dataset.tab === st.tab ? 'page' : 'false');
-  for (const id of ['fav', 'food', 'conbini', 'nagoya', 'end', 'start', 'list']) $(id).hidden = id !== st.tab;
-  renderPick(); renderList(); renderWin('end'); renderWin('start'); renderCal();
+  for (const id of ['fav', 'food', 'conbini', 'maru', 'end', 'start', 'list']) $(id).hidden = id !== st.tab;
+  renderMaru(); renderPick(); renderList(); renderWin('end'); renderWin('start'); renderCal();
 }
 
 function route() {
   const h = location.hash.slice(1);
-  st.tab = ['fav', 'food', 'conbini', 'nagoya', 'end', 'start', 'list'].includes(h) ? h : 'fav';
+  st.tab = ['fav', 'food', 'conbini', 'maru', 'end', 'start', 'list'].includes(h) ? h : 'fav';
   render();
 }
 
@@ -466,6 +505,7 @@ document.addEventListener('click', e => {
     if (d.hide) hide.add(d.hide); else if (d.unhide === '*') hide.clear(); else hide.delete(d.unhide);
     W('nms-hide', [...hide]); renderCal(); return;
   }
+  if (d.mv) { st.mv = d.mv; renderMaru(); return; }
   if (d.ws || d.wk) { if (d.ws) st.ws = d.ws; if (d.wk) st.wk = d.wk; renderWin('end'); renderWin('start'); renderCal(); }
   else if (d.f) { st.f = d.f; renderList(); }
   else if (d.cat) { st.cat = d.cat.startsWith('store:') && st.cat === d.cat ? 'all' : d.cat; renderList(); }
@@ -489,6 +529,8 @@ addEventListener('claude:export', e => e.detail.setRows('#fList', (window.__rows
 
 fetch('data.json', { cache: 'no-cache' }).then(r => { if (!r.ok) throw r.status; return r.json(); }).then(d => {
   D = d;
+  // 名古屋駅周辺の件はタブごと外したので、画面には出さない（データは残っている）
+  D.items = D.items.filter(x => x.group !== 'nagoya');
   renderStats(); route();
   // 今回見た分を覚えておき、次に開いたとき「前回から新しい」を出す
   setTimeout(() => W('nms-seen', D.items.map(x => x.id)), 1500);
