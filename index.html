@@ -462,7 +462,7 @@ function renderMaru() {
     h = cars.map(c => `<article class="kc"><h3>${esc(c.place)}</h3><p class="k">${esc(c.area)}・${esc(c.hours)}</p><ol>${['月','火','水','木','金'].map(w => {
       const l = (c.days || {})[w] || [];
       return `<li class="${w === wd ? 'td' : ''}${l.length ? '' : ' no'}"><b>${w}</b><span>${l.length ? l.map(x => `${esc(x.shop)}：${esc(x.menu)}`).join('<br>') : 'なし'}${w === wd ? '　<small>（今日）</small>' : ''}</span></li>`;
-    }).join('')}</ol>${c.note ? `<p class="k">${esc(c.note)}</p>` : ''}<p class="s">${link(map(c.place + ' 名古屋'), '地図')}　${link(c.url, '出店予定表')}　${md(c.checked)}確認</p></article>`).join('');
+    }).join('')}</ol>${c.note ? `<p class="k">${esc(c.note)}</p>` : ''}<p class="s">${link(map(c.mapQuery || c.place + ' 名古屋'), '地図')}　${link(c.url, '出店予定表')}　${md(c.checked)}確認</p></article>`).join('');
     h = `<div class="mw">${h}</div>`;
   } else {
     const list = st.mv === 'new' ? shops : lunch;
