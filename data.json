@@ -6094,169 +6094,139 @@
     "genre": "ラーメン・つけ麺",
     "dist": "伏見駅 85m",
     "lunch": "1,000〜1,999円",
-    "closed": "日曜"
+    "closed": "日曜",
+    "url": "https://tabelog.com/aichi/A2301/A230102/23038451/"
    },
    {
     "name": "ハンサム バーガー",
     "genre": "ハンバーガー",
     "dist": "伏見駅 123m",
     "lunch": "〜999円",
-    "closed": "月・日・祝"
+    "closed": "月・日・祝",
+    "url": "https://tabelog.com/aichi/A2301/A230102/23058190/"
    },
    {
     "name": "むらさきや",
     "genre": "甘味処・カフェ",
     "dist": "伏見駅 126m",
     "lunch": "1,000〜1,999円",
-    "closed": "日・祝"
+    "closed": "日・祝",
+    "url": "https://tabelog.com/aichi/A2301/A230102/23002358/"
    },
    {
     "name": "鶏そば 啜る 伏見はなれ",
     "genre": "ラーメン",
     "dist": "伏見駅 148m",
     "lunch": "〜999円",
-    "closed": null
+    "closed": null,
+    "url": "https://tabelog.com/aichi/A2301/A230102/23075232/"
    },
    {
     "name": "伏見町POPEYE",
     "genre": "カフェ",
     "dist": "伏見駅 155m",
     "lunch": "1,000〜1,999円",
-    "closed": null
+    "closed": null,
+    "url": "https://tabelog.com/aichi/A2301/A230102/23085692/"
    },
    {
     "name": "産直さばと青魚 伏見あおい",
     "genre": "海鮮・寿司",
     "dist": "伏見駅 204m",
     "lunch": "1,000〜1,999円",
-    "closed": "日曜"
+    "closed": "日曜",
+    "url": "https://tabelog.com/aichi/A2301/A230102/23072428/"
    },
    {
     "name": "ラーメン 大 名古屋店",
     "genre": "ラーメン",
     "dist": "伏見駅 257m",
     "lunch": "〜999円",
-    "closed": null
+    "closed": null,
+    "url": "https://tabelog.com/aichi/A2301/A230102/23036662/"
    },
    {
     "name": "こくら",
     "genre": "鉄板焼き・ステーキ",
     "dist": "伏見駅 288m",
     "lunch": "1,000〜1,999円",
-    "closed": "日・祝"
+    "closed": "日・祝",
+    "url": "https://tabelog.com/aichi/A2301/A230102/23051226/"
    },
    {
     "name": "珈琲処 カラス",
     "genre": "喫茶",
     "dist": "伏見駅 313m",
     "lunch": "〜999円",
-    "closed": null
+    "closed": null,
+    "url": "https://tabelog.com/aichi/A2301/A230102/23006935/"
    },
    {
     "name": "Xató burrata & steak",
     "genre": "ステーキ・ハンバーガー",
     "dist": "伏見駅 354m",
     "lunch": "1,000〜1,999円",
-    "closed": null
-   },
-   {
-    "name": "ローズルーム名古屋",
-    "genre": "鉄板焼き・フレンチ",
-    "dist": "伏見駅 360m",
-    "lunch": "1,000〜1,999円",
-    "closed": null
+    "closed": null,
+    "url": "https://tabelog.com/aichi/A2301/A230102/23057288/"
    },
    {
     "name": "燕参上",
     "genre": "ラーメン",
     "dist": "伏見駅 422m",
     "lunch": "1,000〜1,999円",
-    "closed": "日曜"
+    "closed": "日曜",
+    "url": "https://tabelog.com/aichi/A2301/A230102/23085798/"
    },
    {
     "name": "肉ヤキ酒場 ニクノウタゲ",
     "genre": "焼肉",
     "dist": "丸の内駅 103m",
     "lunch": "1,000〜1,999円",
-    "closed": null
+    "closed": null,
+    "url": "https://tabelog.com/aichi/A2301/A230102/23079952/"
    },
    {
     "name": "鶏そば 啜る 丸の内本店",
     "genre": "ラーメン",
     "dist": "丸の内駅 124m",
     "lunch": "〜999円",
-    "closed": "日・祝"
+    "closed": "日・祝",
+    "url": "https://tabelog.com/aichi/A2301/A230102/23069832/"
    },
    {
     "name": "濃厚中華そば 佐とう",
     "genre": "ラーメン",
     "dist": "丸の内駅 184m",
     "lunch": "〜999円",
-    "closed": "日曜"
+    "closed": "日曜",
+    "url": "https://tabelog.com/aichi/A2301/A230102/23068999/"
    },
    {
     "name": "肉うどん さんすけ",
     "genre": "うどん",
     "dist": "丸の内駅 211m",
     "lunch": "〜999円",
-    "closed": null
+    "closed": null,
+    "url": "https://tabelog.com/aichi/A2301/A230102/23065487/"
    },
    {
     "name": "咲夜島",
     "genre": "しゃぶしゃぶ・海鮮",
     "dist": "丸の内駅 249m",
     "lunch": "1,000〜1,999円",
-    "closed": null
+    "closed": null,
+    "url": "https://tabelog.com/aichi/A2301/A230102/23086661/"
    },
    {
     "name": "喫茶ニューポピー",
     "genre": "喫茶",
     "dist": "丸の内駅 398m",
     "lunch": "1,000〜1,999円",
-    "closed": null
+    "closed": null,
+    "url": "https://tabelog.com/aichi/A2301/A230102/23069929/"
    }
   ],
   "kitchenCars": [
-   {
-    "place": "名古屋インターシティ",
-    "area": "錦1丁目・伏見駅のすぐ近く",
-    "hours": "平日 11:00〜14:00",
-    "url": "https://schedule.mellow.jp/ss_web/markets/5PTWyD",
-    "checked": "2026-12-30",
-    "days": {
-     "月": [
-      {
-       "shop": "むら川 築地藤村館",
-       "menu": "サーモンのレアカツ海苔弁"
-      }
-     ],
-     "火": [
-      {
-       "shop": "肉騒動",
-       "menu": "希少部位赤身ステーキ丼"
-      }
-     ],
-     "水": [
-      {
-       "shop": "あしいろキッチンカー",
-       "menu": "煮込みハンバーグ弁当"
-      }
-     ],
-     "木": [
-      {
-       "shop": "天ぷら屋やまとや",
-       "menu": "やまとや天丼"
-      }
-     ],
-     "金": [
-      {
-       "shop": "国産やきとりパパちゃん",
-       "menu": "モモ焼鳥丼"
-      }
-     ]
-    },
-    "note": "年明けは1/4(月)に肉騒動、1/8(金)のパパちゃんからいつもの曜日に戻る予定です。"
-   },
    {
     "place": "名古屋シミズ富国生命ビル 東側",
     "area": "丸の内1丁目・伏見駅のすぐ近く",
@@ -6392,6 +6362,46 @@
     "mapQuery": "名古屋シミズ富国生命ビル 名古屋市中区丸の内1丁目16"
    },
    {
+    "place": "名古屋インターシティ",
+    "area": "錦1丁目・伏見駅のすぐ近く",
+    "hours": "平日 11:00〜14:00",
+    "url": "https://schedule.mellow.jp/ss_web/markets/5PTWyD",
+    "checked": "2026-12-30",
+    "days": {
+     "月": [
+      {
+       "shop": "むら川 築地藤村館",
+       "menu": "サーモンのレアカツ海苔弁"
+      }
+     ],
+     "火": [
+      {
+       "shop": "肉騒動",
+       "menu": "希少部位赤身ステーキ丼"
+      }
+     ],
+     "水": [
+      {
+       "shop": "あしいろキッチンカー",
+       "menu": "煮込みハンバーグ弁当"
+      }
+     ],
+     "木": [
+      {
+       "shop": "天ぷら屋やまとや",
+       "menu": "やまとや天丼"
+      }
+     ],
+     "金": [
+      {
+       "shop": "国産やきとりパパちゃん",
+       "menu": "モモ焼鳥丼"
+      }
+     ]
+    },
+    "note": "年明けは1/4(月)に肉騒動、1/8(金)のパパちゃんからいつもの曜日に戻る予定です。"
+   },
+   {
     "place": "名古屋東京海上日動ビルディング",
     "area": "丸の内2丁目",
     "hours": "平日 11:30〜13:30",
@@ -6471,7 +6481,8 @@
   "notes": [
    "年末年始（12/30〜1/3）は、平日だけ営業の店とキッチンカーはほぼ休みです。休まず営業と確かめられたのは丸八 伏見別邸（11:00〜22:00）だけです。",
    "カレー煮込うどん鯱市 錦通伏見店は12/27で閉店しました（NAGOYAJIN）。",
-   "これからオープン予定の飲食店は、この辺りでは見つかりませんでした。"
+   "これからオープン予定の飲食店は、この辺りでは見つかりませんでした。",
+   "ローズルーム名古屋は閉店していたので、昼の店から外しました（食べログ）。"
   ],
   "sources": [
    {
