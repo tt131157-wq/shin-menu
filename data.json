@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "stores": {
   "マクドナルド": "ハンバーガー",
   "モスバーガー": "ハンバーガー",
@@ -89,7 +89,7 @@
    "endNote": "2027年1月上旬予定",
    "url": "https://www.mcdonalds.co.jp/company/news/2026/1209a/",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "24f890d16f",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -105,7 +105,7 @@
    "endNote": "2027年1月上旬予定",
    "url": "https://www.mcdonalds.co.jp/company/news/2026/1119a/",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "f7bb1daa33",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -121,7 +121,7 @@
    "endNote": "2027年1月上旬予定",
    "url": "https://www.mcdonalds.co.jp/company/news/2026/1126a/",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "25c9ac01be",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -137,24 +137,8 @@
    "endNote": "2026年12月下旬予定",
    "url": "https://www.mcdonalds.co.jp/company/news/2026/1209a/",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "fb0c9bc7ff",
-   "group": "food",
-   "firstSeen": "2026-12-18"
-  },
-  {
-   "store": "マクドナルド",
-   "name": "トクニナルド パーティーセット",
-   "kind": "期間限定",
-   "desc": "ナゲット・ポテトL・ももチキンのお得なセット",
-   "price": "1,420円〜",
-   "start": "2026-12-16",
-   "end": "2026-12-31",
-   "endNote": null,
-   "url": "https://www.mcdonalds.co.jp/company/news/2026/1208a/",
-   "source": "公式サイト",
-   "checked": "2026-12-18",
-   "id": "feb2dd0871",
    "group": "food",
    "firstSeen": "2026-12-18"
   },
@@ -169,7 +153,7 @@
    "endNote": "2027年1月下旬まで",
    "url": "https://www.mos.co.jp/company/pr_pdf/pr_261105_1.pdf",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "ca2d4c22a9",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -185,7 +169,7 @@
    "endNote": "2027年1月下旬まで（数量限定・なくなり次第終了）",
    "url": "https://www.mos.co.jp/company/pr_pdf/pr_261105_1.pdf",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "32eb410a90",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -201,7 +185,7 @@
    "endNote": "2027年1月下旬まで",
    "url": "https://www.mos.co.jp/company/pr_pdf/pr_261105_3.pdf",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "669b81b767",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -217,7 +201,7 @@
    "endNote": "2027年1月下旬まで",
    "url": "https://www.mos.co.jp/company/pr_pdf/pr_261105_3.pdf",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "a45dd8542f",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -233,7 +217,7 @@
    "endNote": "2027年3月下旬まで",
    "url": "https://www.mos.co.jp/company/pr_pdf/pr_261105_3.pdf",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "0c8fb9840a",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -249,7 +233,7 @@
    "endNote": "数量限定・なくなり次第終了",
    "url": "https://japan.kfc.co.jp/news_release/8195",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "2198050dfa",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -265,7 +249,7 @@
    "endNote": "数量限定・なくなり次第終了",
    "url": "https://japan.kfc.co.jp/news_release/8194",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "c84e5e57ea",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -281,7 +265,7 @@
    "endNote": "数量限定・なくなり次第終了",
    "url": "https://japan.kfc.co.jp/news_release/8194",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "2f2a702cdd",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -297,7 +281,7 @@
    "endNote": null,
    "url": "https://www.freshnessburger.co.jp/brandnews/5201/",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "14b3f77c5c",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -313,7 +297,7 @@
    "endNote": null,
    "url": "https://www.freshnessburger.co.jp/brandnews/5201/",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "e95ff9d0a8",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -329,7 +313,7 @@
    "endNote": null,
    "url": "https://www.freshnessburger.co.jp/brandnews/5205/",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "d40958bef7",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -345,7 +329,7 @@
    "endNote": null,
    "url": "https://www.freshnessburger.co.jp/brandnews/5219/",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "6411bf6641",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -361,7 +345,7 @@
    "endNote": "2027年1月上旬まで予定・なくなり次第終了",
    "url": "https://www.zetteria.jp/news/press/roast-beef_burger2_202612.pdf",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "d016f220af",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -377,7 +361,7 @@
    "endNote": "2027年1月中旬まで予定・なくなり次第終了",
    "url": "https://www.zetteria.jp/news/press/strawberry_sweets_202612.pdf",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "5911731b18",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -393,7 +377,7 @@
    "endNote": "2027年1月中旬まで予定・なくなり次第終了",
    "url": "https://www.zetteria.jp/news/press/strawberry_sweets_202612.pdf",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "28ab3dcbe9",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -409,7 +393,7 @@
    "endNote": "期間限定（終了日未定）",
    "url": "https://www.zetteria.jp/news/press/meet_pie_202612.pdf",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "76c6bfe04f",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -425,7 +409,7 @@
    "endNote": "なくなり次第終了",
    "url": "https://www.zetteria.jp/news/press/furu_potato_202611.pdf",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "b9d5f8e1fd",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -441,7 +425,7 @@
    "endNote": "なくなり次第終了",
    "url": "https://subway.co.jp/news/9p61j8ilw/",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "827637054d",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -457,7 +441,7 @@
    "endNote": "なくなり次第終了",
    "url": "https://subway.co.jp/news/9p61j8ilw/",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "3fd47fac76",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -473,7 +457,7 @@
    "endNote": "なくなり次第終了",
    "url": "https://subway.co.jp/news/20261112_01/",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "3924d41749",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -489,7 +473,7 @@
    "endNote": "なくなり次第終了",
    "url": "https://subway.co.jp/news/20261112_01/",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "b12f5b0b24",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -505,7 +489,7 @@
    "endNote": "なくなり次第終了",
    "url": "https://subway.co.jp/news/20261112_01/",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "464d74e3cb",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -521,7 +505,7 @@
    "endNote": "原材料がなくなり次第終了",
    "url": "https://www.misterdonut.jp/businessinfo/news_release/pdf/nr_261130_01.pdf",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "90012dfef0",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -537,7 +521,7 @@
    "endNote": "原材料がなくなり次第終了",
    "url": "https://www.misterdonut.jp/businessinfo/news_release/pdf/nr_261130_01.pdf",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "48db628d9a",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -553,7 +537,7 @@
    "endNote": "原材料がなくなり次第終了",
    "url": "https://www.misterdonut.jp/businessinfo/news_release/pdf/nr_261020_01.pdf",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "2bf0b9e05f",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -569,7 +553,7 @@
    "endNote": "原材料がなくなり次第終了",
    "url": "https://www.misterdonut.jp/businessinfo/news_release/pdf/nr_261020_01.pdf",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "b4934261cf",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -585,7 +569,7 @@
    "endNote": "原材料がなくなり次第終了",
    "url": "https://www.misterdonut.jp/businessinfo/news_release/pdf/nr_261020_01.pdf",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "f02764d077",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -601,7 +585,7 @@
    "endNote": "今月のおすすめフレーバー（終了日記載なし）",
    "url": "https://www.br31.jp/contents/topics/261201_01.html",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "258a52f9f6",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -617,7 +601,7 @@
    "endNote": "終了日未定（早期終了の場合あり）",
    "url": "https://stories.starbucks.co.jp/press/2026/pr-2026-1130/",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "24e8a95bda",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -633,7 +617,7 @@
    "endNote": "終了日未定（早期終了の場合あり）",
    "url": "https://stories.starbucks.co.jp/press/2026/pr-2026-1116/",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "e064ea8cee",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -649,7 +633,7 @@
    "endNote": "終了日未定（早期終了の場合あり）",
    "url": "https://stories.starbucks.co.jp/press/2026/pr-2026-1117/",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "ea5c6a2d1e",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -665,7 +649,7 @@
    "endNote": "終了日未定（早期終了の場合あり）",
    "url": "https://prtimes.com/main/html/rd/p/000000306.000033194.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "95285b4d48",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -681,7 +665,7 @@
    "endNote": "終了日未定（早期終了の場合あり）",
    "url": "https://prtimes.com/main/html/rd/p/000000306.000033194.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "059b852baf",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -697,7 +681,7 @@
    "endNote": "終了日の記載なし",
    "url": "https://www.doutor.co.jp/news/newsrelease/detail/20261111162642.html",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "79e966cf2b",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -713,7 +697,7 @@
    "endNote": "終了日の記載なし",
    "url": "https://www.doutor.co.jp/news/newsrelease/detail/20261111162642.html",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "5812ea41fd",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -729,7 +713,7 @@
    "endNote": "終了日の記載なし",
    "url": "https://www.doutor.co.jp/news/newsrelease/detail/20261111162642.html",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "80d77f7c3c",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -745,7 +729,7 @@
    "endNote": "朝10:30まで・終了日の記載なし",
    "url": "https://www.doutor.co.jp/news/newsrelease/detail/20261111162642.html",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "3c87f6d43d",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -761,7 +745,7 @@
    "endNote": "数量限定・なくなり次第終了",
    "url": "https://www.doutor.co.jp/news/newsrelease/detail/20261111162642.html",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "3c70995c03",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -777,7 +761,7 @@
    "endNote": "終了日の記載なし",
    "url": "https://www.tullys.co.jp/company/pressrelease/2026/11/2026_light_up_holiday_drink.html",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "cd65df47ee",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -793,7 +777,7 @@
    "endNote": "終了日の記載なし",
    "url": "https://www.tullys.co.jp/company/pressrelease/2026/11/2026_light_up_holiday_drink.html",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "6b0f09518b",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -809,7 +793,7 @@
    "endNote": "終了日の記載なし",
    "url": "https://www.tullys.co.jp/company/pressrelease/2026/11/2026_light_up_holiday_drink.html",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "7c07b93e14",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -825,7 +809,7 @@
    "endNote": "終了日の記載なし",
    "url": "https://www.tullys.co.jp/company/pressrelease/2026/10/2026_holiday_drink.html",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "5b5d1596dd",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -841,7 +825,7 @@
    "endNote": "終了日の記載なし",
    "url": "https://www.tullys.co.jp/company/pressrelease/2026/10/2026_holiday_drink.html",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "f3ae28db17",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -857,7 +841,7 @@
    "endNote": "2027年1月中旬終了予定・なくなり次第終了",
    "url": "https://www.atpress.ne.jp/news/650260",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "57d4870381",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -873,7 +857,7 @@
    "endNote": "2027年1月中旬終了予定・なくなり次第終了",
    "url": "https://www.atpress.ne.jp/news/650260",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "ed7f459c41",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -889,7 +873,7 @@
    "endNote": "2027年1月中旬終了予定・なくなり次第終了",
    "url": "https://www.atpress.ne.jp/news/650260",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "1c60324cbc",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -905,7 +889,7 @@
    "endNote": "2027年1月上旬終了予定",
    "url": "https://www.atpress.ne.jp/news/648866",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "abba8fcbca",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -921,7 +905,7 @@
    "endNote": "2027年1月上旬終了予定",
    "url": "https://www.atpress.ne.jp/news/648866",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "73f29d170b",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -937,7 +921,7 @@
    "endNote": "終了日の記載なし",
    "url": "https://www.hoshinocoffee.com/menu.html",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "433c6c5469",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -953,7 +937,7 @@
    "endNote": "終了日の記載なし",
    "url": "https://www.hoshinocoffee.com/menu.html",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "0f35bedc5f",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -969,7 +953,7 @@
    "endNote": "終了日の記載なし",
    "url": "https://www.hoshinocoffee.com/menu.html",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "e259a9433f",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -985,7 +969,7 @@
    "endNote": "終了日の記載なし",
    "url": "https://www.hoshinocoffee.com/menu.html",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "7081985684",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1001,7 +985,7 @@
    "endNote": "終了日の記載なし・一部店舗のみ",
    "url": "https://www.hoshinocoffee.com/menu.html",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "94c360cf72",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1017,7 +1001,7 @@
    "endNote": null,
    "url": "https://prtimes.jp/main/html/rd/p/000000186.000085701.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "f7035883e4",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1033,7 +1017,7 @@
    "endNote": null,
    "url": "https://prtimes.jp/main/html/rd/p/000000186.000085701.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "3b929ea8e0",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1049,7 +1033,7 @@
    "endNote": null,
    "url": "https://prtimes.jp/main/html/rd/p/000000192.000085701.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "63e60c0e5f",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1065,7 +1049,7 @@
    "endNote": null,
    "url": "https://prtimes.jp/main/html/rd/p/000000192.000085701.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "0aae4b300e",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1081,7 +1065,7 @@
    "endNote": "2027年2月上旬終了予定・なくなり次第終了",
    "url": "https://www.ucc.co.jp/company/news/2026/rel261030.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "86d1544c42",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1097,7 +1081,7 @@
    "endNote": "冬限定・終了日の記載なし",
    "url": "https://www.doutor.co.jp/news/newsrelease/detail/20261118152305.html",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "d4ad33ea71",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1113,7 +1097,7 @@
    "endNote": "冬限定・終了日の記載なし",
    "url": "https://www.doutor.co.jp/news/newsrelease/detail/20261104164940.html",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "f0e7b4e4c6",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1129,7 +1113,7 @@
    "endNote": "終了日の記載なし",
    "url": "https://www.doutor.co.jp/news/newsrelease/detail/20261104164940.html",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "1217676c6a",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1145,7 +1129,7 @@
    "endNote": "販売終了時期未定",
    "url": "https://www.sukiya.jp/news/Press_sukiya_20261020_sukinabe.pdf",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "aef84aea42",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1161,7 +1145,7 @@
    "endNote": "販売終了時期未定",
    "url": "https://www.sukiya.jp/news/Press_sukiya_20261118_shiraga.pdf",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "b8761f69a3",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1177,7 +1161,7 @@
    "endNote": "販売終了時期未定",
    "url": "https://www.sukiya.jp/news/Press_sukiya_20261201_bibimbap.pdf",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "70f6ce5fdf",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1193,7 +1177,7 @@
    "endNote": "販売終了時期未定",
    "url": "https://www.sukiya.jp/news/Press_sukiya_20261110_tontan.pdf",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "02e36e6e73",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1209,7 +1193,7 @@
    "endNote": "販売終了時期未定（一部店舗のみ）",
    "url": "https://www.sukiya.jp/news/Press_sukiya_20261217_shakeichigo.pdf",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "1e859b04f6",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1225,7 +1209,7 @@
    "endNote": "期間限定・食材がなくなり次第終了",
    "url": "https://www.yoshinoya.com/wp-content/uploads/2026/11/20103112/news_2026112401.pdf",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "6187398d6e",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1241,7 +1225,7 @@
    "endNote": null,
    "url": "https://www.yoshinoya.com/lp/gyusuki_202610/",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "d3343faf05",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1257,7 +1241,7 @@
    "endNote": "期間限定（終了日未定）",
    "url": "https://www.yoshinoya.com/lp/gyunikudofu_202610/",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "5ce8298212",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1273,7 +1257,7 @@
    "endNote": null,
    "url": "https://www.matsuyafoods.co.jp/matsuya/whatsnew/menu/200449.html",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "cf1aa54f92",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1289,7 +1273,7 @@
    "endNote": null,
    "url": "https://www.matsuyafoods.co.jp/matsuya/whatsnew/menu/199233.html",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "7264defb77",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1305,7 +1289,7 @@
    "endNote": null,
    "url": "https://www.matsuyafoods.co.jp/matsuya/whatsnew/menu/196790.html",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "9465da38db",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1321,7 +1305,7 @@
    "endNote": "冬限定（終了日未定）",
    "url": "https://www.matsuyafoods.co.jp/matsuya/whatsnew/menu/196789.html",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "509c83d541",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1337,7 +1321,7 @@
    "endNote": null,
    "url": "https://www.nakau.co.jp/jp/news/upload/duck_soba_20261217.pdf",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "64889a106f",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1353,7 +1337,7 @@
    "endNote": null,
    "url": "https://www.nakau.co.jp/jp/news/upload/zuke_salmon_20261216.pdf",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "77d381648e",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1369,7 +1353,7 @@
    "endNote": null,
    "url": "https://www.nakau.co.jp/jp/news/upload/tori_harami_20261202.pdf",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "d1382cf607",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1385,7 +1369,7 @@
    "endNote": "期間限定（終了日未定）・毎日なくなり次第終了",
    "url": "https://www.nakau.co.jp/jp/news/upload/salmon_roe_bowl_20261104.pdf",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "1fbb115f33",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1401,7 +1385,7 @@
    "endNote": "期間限定（終了日未定）",
    "url": "https://www.nakau.co.jp/jp/news/upload/spicy_pollack_roe_20261118.pdf",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "423b8c8dc4",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1417,7 +1401,7 @@
    "endNote": "食材がなくなり次第終了",
    "url": "https://prtimes.jp/main/html/rd/p/000001407.000032350.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "5bc75c0d26",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1433,7 +1417,7 @@
    "endNote": "食材がなくなり次第終了",
    "url": "https://prtimes.jp/main/html/rd/p/000001396.000032350.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "343a585288",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1449,7 +1433,7 @@
    "endNote": "食材がなくなり次第終了",
    "url": "https://prtimes.jp/main/html/rd/p/000001390.000032350.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "ba33dd5ac7",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1465,24 +1449,8 @@
    "endNote": "2027年1月中旬まで（予定）",
    "url": "https://www.tenya.jp/menu/limited/kani-to-hotate-no-fuyusachi-tendon/",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "bfee498e93",
-   "group": "food",
-   "firstSeen": "2026-12-18"
-  },
-  {
-   "store": "天丼てんや",
-   "name": "年越し天ぷら",
-   "kind": "季節限定",
-   "desc": "大晦日受け取りの予約制天ぷら",
-   "price": "1,200円〜",
-   "start": "2026-11-12",
-   "end": "2026-12-31",
-   "endNote": "店頭予約は12/29まで・受取は12/31",
-   "url": "https://www.tenya.jp/takeout/limited/toshikosi-tempura/",
-   "source": "公式サイト",
-   "checked": "2026-12-18",
-   "id": "206a027042",
    "group": "food",
    "firstSeen": "2026-12-18"
   },
@@ -1497,7 +1465,7 @@
    "endNote": null,
    "url": "https://www.yayoiken.com/contents/news/261125_butterbeef.html",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "074a5d0bc8",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1513,7 +1481,7 @@
    "endNote": null,
    "url": "https://www.yayoiken.com/contents/news/261030_sukiyaki.html",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "10bbafda89",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1529,7 +1497,7 @@
    "endNote": null,
    "url": "https://www.yayoiken.com/contents/news/261110_chige.html",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "543dafc596",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1545,7 +1513,7 @@
    "endNote": null,
    "url": "https://www.yayoiken.com/contents/news/261126_kobachi.html",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "546e968aeb",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1561,7 +1529,7 @@
    "endNote": "3万食限定・なくなり次第終了（店内飲食のみ）",
    "url": "https://www.ootoya.com/news/320.html",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "0672eac123",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1577,7 +1545,7 @@
    "endNote": "数量限定・早期終了の場合あり",
    "url": "https://www.ootoya.com/news/315.html",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "6745720576",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1593,7 +1561,7 @@
    "endNote": "数量限定・早期終了の場合あり",
    "url": "https://www.ootoya.com/news/315.html",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "6d07cd9974",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1609,7 +1577,7 @@
    "endNote": "数量限定・早期終了の場合あり",
    "url": "https://www.ootoya.com/news/314.html",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "7451d0cf64",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1625,7 +1593,7 @@
    "endNote": null,
    "url": "https://www.ootoya.com/news/314.html",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "8c8360ab12",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1641,7 +1609,7 @@
    "endNote": "食材がなくなり次第終了",
    "url": "https://prtimes.jp/main/html/rd/p/000001392.000032350.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "ed33747a55",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1657,7 +1625,7 @@
    "endNote": "期間限定（終了日未定）",
    "url": "https://www.hamakatsu.jp/news/2026/1112_1/",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "ace62fad70",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1673,7 +1641,7 @@
    "endNote": "一部店舗限定",
    "url": "https://www.hamakatsu.jp/menu/menu_limited/winter_2026/",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "35cf1aee67",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1689,7 +1657,7 @@
    "endNote": null,
    "url": "https://www.hottomotto.com/contents/news/20261125_new.html",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "77a4adcb2d",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1705,7 +1673,7 @@
    "endNote": null,
    "url": "https://www.hottomotto.com/contents/news/20261124_new.html",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "425a325ed7",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1721,7 +1689,7 @@
    "endNote": null,
    "url": "https://www.hottomotto.com/contents/news/20261126_new.html",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "fc32629023",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1737,7 +1705,7 @@
    "endNote": null,
    "url": "https://www.hottomotto.com/contents/news/20261127_new.html",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "9857830aad",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1753,7 +1721,7 @@
    "endNote": null,
    "url": "https://www.hokkahokka-tei.jp/news/sh9fYBFY",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "038daced50",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1769,7 +1737,7 @@
    "endNote": null,
    "url": "https://prtimes.jp/main/html/rd/p/000000283.000024682.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "4366eaa072",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1785,7 +1753,7 @@
    "endNote": null,
    "url": "https://prtimes.jp/main/html/rd/p/000001612.000044964.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "2c67ec3a09",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1801,7 +1769,7 @@
    "endNote": "2026年12月下旬まで（予定）",
    "url": "https://prtimes.jp/main/html/rd/p/000001574.000044964.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "31d17e78c1",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1817,7 +1785,7 @@
    "endNote": "2026年12月下旬まで（予定）",
    "url": "https://prtimes.jp/main/html/rd/p/000001574.000044964.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "bc8e5d803b",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1833,7 +1801,7 @@
    "endNote": "期間限定（終了日未定）",
    "url": "https://www.yamaokaya.com/menus/limited/",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "caaea3c515",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1849,7 +1817,7 @@
    "endNote": "2026年12月〜2027年1月販売予定（店舗により異なる・一部店舗）",
    "url": "https://misoya.net/limited/hiroshima-2026/",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "2bc6b98a52",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1865,7 +1833,7 @@
    "endNote": "2026年12月〜2027年2月販売予定（店舗により異なる・一部店舗）",
    "url": "https://misoya.net/limited/2026-2027-konayuki/",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "3fe89f27be",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1881,7 +1849,7 @@
    "endNote": "食材がなくなり次第終了",
    "url": "https://prtimes.jp/main/html/rd/p/000000083.000048716.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "93ce974c32",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1897,7 +1865,7 @@
    "endNote": "食材がなくなり次第終了",
    "url": "https://prtimes.jp/main/html/rd/p/000000083.000048716.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "240836b9d3",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1913,7 +1881,7 @@
    "endNote": "期間限定（終了日未定）",
    "url": "https://www.kourakuen.co.jp/news/",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "7dd0ad04ab",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1929,7 +1897,7 @@
    "endNote": "期間限定（終了日未定）",
    "url": "https://www.kourakuen.co.jp/news/",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "587b5ab82d",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1945,7 +1913,7 @@
    "endNote": null,
    "url": "https://prtimes.jp/main/html/rd/p/000000049.000152950.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "3ab6f0dfe7",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1961,7 +1929,7 @@
    "endNote": null,
    "url": "https://prtimes.jp/main/html/rd/p/000000049.000152950.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "fe723c30ad",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1977,7 +1945,7 @@
    "endNote": "期間限定（終了日未定・345店舗で販売）",
    "url": "https://www.ringerhut.jp/news/2026/1110_1/",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "c40008bb93",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -1993,7 +1961,7 @@
    "endNote": "期間限定（終了日未定・全国のフードコート店舗のみ）",
    "url": "https://www.ringerhut.jp/news/2026/1202_1/",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "606eccc0d5",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2009,7 +1977,7 @@
    "endNote": null,
    "url": "https://prtimes.jp/main/html/rd/p/000001106.000010329.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "75ee6507c4",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2025,7 +1993,7 @@
    "endNote": null,
    "url": "https://www.ohsho.co.jp/event/fair/_20261110_1.html",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "23e034d4fc",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2041,7 +2009,7 @@
    "endNote": "期間限定（終了日未定）",
    "url": "https://prtimes.jp/main/html/rd/p/000000341.000056642.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "dcf3c1dcd9",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2057,7 +2025,7 @@
    "endNote": "期間限定（終了日未定）",
    "url": "https://prtimes.jp/main/html/rd/p/000000341.000056642.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "497bd6180c",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2073,7 +2041,7 @@
    "endNote": "期間限定（終了日未定）",
    "url": "https://prtimes.jp/main/html/rd/p/000000341.000056642.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "70e731eaa2",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2089,7 +2057,7 @@
    "endNote": null,
    "url": "https://jp.marugame.com/en/campaign/kimetsu/",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "fb8dcecf0f",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2105,7 +2073,7 @@
    "endNote": "2027年2月上旬頃まで（予定）",
    "url": "https://www.hanamaruudon.com/news/2026/1202-11866.html",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "ba0bd385d6",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2121,7 +2089,7 @@
    "endNote": "2027年2月上旬頃まで（予定）",
    "url": "https://www.hanamaruudon.com/news/2026/1202-11866.html",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "6d69e6cf46",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2137,7 +2105,7 @@
    "endNote": "2027年2月中旬頃まで（予定）",
    "url": "https://www.hanamaruudon.com/news/2026/1202-11866.html",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "8a1e392542",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2153,7 +2121,7 @@
    "endNote": "販売予定数に達し次第終了",
    "url": "https://prtimes.jp/main/html/rd/p/000000867.000049164.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "c466949524",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2169,24 +2137,8 @@
    "endNote": "販売予定数に達し次第終了",
    "url": "https://prtimes.jp/main/html/rd/p/000000867.000049164.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "10ae9ab3c2",
-   "group": "food",
-   "firstSeen": "2026-12-18"
-  },
-  {
-   "store": "くら寿司",
-   "name": "サンエックスユニバース コラボメニュー",
-   "kind": "期間限定",
-   "desc": "リラックマ等のコラボプレートやスープ",
-   "price": "280円〜",
-   "start": "2026-12-10",
-   "end": "2026-12-31",
-   "endNote": "一部商品は原宿店限定",
-   "url": "https://kyodonewsprwire.jp/release/202612031549",
-   "source": "プレスリリース",
-   "checked": "2026-12-18",
-   "id": "244d471810",
    "group": "food",
    "firstSeen": "2026-12-18"
   },
@@ -2201,7 +2153,7 @@
    "endNote": "予定数量に達し次第終了",
    "url": "https://kyodonewsprwire.jp/release/202611240792",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "e012ffe95b",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2217,7 +2169,7 @@
    "endNote": "予定数量に達し次第終了",
    "url": "https://kyodonewsprwire.jp/release/202611240792",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "01eb616df3",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2233,7 +2185,7 @@
    "endNote": "なくなり次第終了",
    "url": "https://prtimes.jp/main/html/rd/p/000001243.000097263.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "28aeba8153",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2249,7 +2201,7 @@
    "endNote": "なくなり次第終了",
    "url": "https://prtimes.jp/main/html/rd/p/000001243.000097263.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "ac01840625",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2265,7 +2217,7 @@
    "endNote": "なくなり次第終了",
    "url": "https://prtimes.jp/main/html/rd/p/000001243.000097263.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "f9e07a47a4",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2281,7 +2233,7 @@
    "endNote": "予定。在庫等で早期終了の場合あり",
    "url": "https://prtimes.jp/main/html/rd/p/000001272.000018731.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "4b7b78f1bb",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2297,7 +2249,7 @@
    "endNote": "期間限定（終了日未定）・平日店内のみ",
    "url": "https://prtimes.jp/main/html/rd/p/000001274.000018731.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "1122dae1df",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2313,7 +2265,7 @@
    "endNote": "平日15時まで・店内飲食限定",
    "url": "https://prtimes.jp/main/html/rd/p/000001274.000018731.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "81ae81de77",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2329,7 +2281,7 @@
    "endNote": "なくなり次第終了",
    "url": "https://prtimes.jp/main/html/rd/p/000000253.000020954.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "d7ef0dadae",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2345,7 +2297,7 @@
    "endNote": "なくなり次第終了",
    "url": "https://prtimes.jp/main/html/rd/p/000000253.000020954.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "0570b119be",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2361,7 +2313,7 @@
    "endNote": null,
    "url": "https://www.sato-res.com/blogs/news/20261210-sato-kurogewagyufair",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "cee3b47c7d",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2377,7 +2329,7 @@
    "endNote": "予定",
    "url": "https://prtimes.jp/main/html/rd/p/000001068.000122416.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "3c522769d6",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2393,7 +2345,7 @@
    "endNote": "期間限定（終了日未定）・売り切れ時は提供不可",
    "url": "https://www.sato-res.com/en/blogs/news/20261204-sato-kanitabehodai",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "f6332987ed",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2409,7 +2361,7 @@
    "endNote": "期間限定（終了日未定）",
    "url": "https://www.sato-res.com/pages/sato-menu",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "54f1ea4eca",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2425,7 +2377,7 @@
    "endNote": "期間限定（終了日未定）",
    "url": "https://prtimes.jp/main/html/rd/p/000000495.000031654.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "bf6e32a0c2",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2441,7 +2393,7 @@
    "endNote": "期間限定（終了日未定）",
    "url": "https://prtimes.jp/main/html/rd/p/000000497.000031654.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "3beceed36a",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2457,7 +2409,7 @@
    "endNote": "期間限定（終了日未定）",
    "url": "https://digitalpr.jp/r/149136",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "c3290d3ea2",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2473,7 +2425,7 @@
    "endNote": "関東は11/10頃から・終了日未定",
    "url": "https://digitalpr.jp/r/145630",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "ea8f23b106",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2489,7 +2441,7 @@
    "endNote": null,
    "url": "https://prtimes.jp/main/html/rd/p/000000764.000017486.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "180bc28fd8",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2505,7 +2457,7 @@
    "endNote": null,
    "url": "https://prtimes.jp/main/html/rd/p/000000764.000017486.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "d6e941b884",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2521,7 +2473,7 @@
    "endNote": "なくなり次第終了",
    "url": "https://prtimes.jp/main/html/rd/p/000000764.000017486.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "5421bef0f3",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2537,7 +2489,7 @@
    "endNote": null,
    "url": "https://prtimes.jp/main/html/rd/p/000000764.000017486.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "f03746d24f",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2553,7 +2505,7 @@
    "endNote": "2027年2月上旬まで（予定）",
    "url": "https://prtimes.jp/main/html/rd/p/000000800.000017486.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "e6a915b0e1",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2569,7 +2521,7 @@
    "endNote": "2027年2月上旬まで（予定）",
    "url": "https://prtimes.jp/main/html/rd/p/000000800.000017486.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "29ec98d23f",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2585,7 +2537,7 @@
    "endNote": "2027年2月上旬まで（予定）",
    "url": "https://prtimes.jp/main/html/rd/p/000000800.000017486.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "3b4755aec8",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2601,7 +2553,7 @@
    "endNote": "2027年2月上旬まで（予定）",
    "url": "https://prtimes.jp/main/html/rd/p/000000800.000017486.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "0a42cde99c",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2617,7 +2569,7 @@
    "endNote": "2027年2月上旬まで（予定）・なくなり次第終了",
    "url": "https://prtimes.jp/main/html/rd/p/000000779.000017486.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "ba40ddaf2f",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2633,7 +2585,7 @@
    "endNote": null,
    "url": "https://prtimes.jp/main/html/rd/p/000000736.000017486.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "cc2cae935f",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2649,7 +2601,7 @@
    "endNote": null,
    "url": "https://prtimes.jp/main/html/rd/p/000000736.000017486.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "95dd48fe58",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2665,7 +2617,7 @@
    "endNote": null,
    "url": "https://prtimes.jp/main/html/rd/p/000000736.000017486.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "7f55fde3cd",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2681,7 +2633,7 @@
    "endNote": null,
    "url": "https://prtimes.jp/main/html/rd/p/000000736.000017486.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "4450a85218",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2697,7 +2649,7 @@
    "endNote": "なくなり次第終了・店内飲食限定",
    "url": "https://prtimes.jp/main/html/rd/p/000000790.000017486.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "b6207733f6",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2713,7 +2665,7 @@
    "endNote": "数量限定・なくなり次第終了",
    "url": "https://prtimes.com/main/html/rd/p/000000799.000017486.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "8bb416a6e6",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2729,7 +2681,7 @@
    "endNote": "商品により販売期間が異なる",
    "url": "https://prtimes.jp/main/html/rd/p/000000791.000017486.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "763ae9a02b",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2745,7 +2697,7 @@
    "endNote": "商品により販売期間が異なる",
    "url": "https://prtimes.jp/main/html/rd/p/000000791.000017486.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "30a105c844",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2761,7 +2713,7 @@
    "endNote": "商品により販売期間が異なる",
    "url": "https://prtimes.jp/main/html/rd/p/000000791.000017486.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "28b05e4001",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2777,7 +2729,7 @@
    "endNote": "商品により販売期間が異なる",
    "url": "https://prtimes.jp/main/html/rd/p/000000791.000017486.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "e17f78175f",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2793,7 +2745,7 @@
    "endNote": "なくなり次第終了",
    "url": "https://prtimes.jp/main/html/rd/p/000000792.000017486.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "3b701ce1e1",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2809,7 +2761,7 @@
    "endNote": "1月下旬終了予定",
    "url": "https://www.cocos-jpn.co.jp/news/2026/menu/1203-124316.html",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "b587b452e5",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2825,7 +2777,7 @@
    "endNote": "1月下旬終了予定",
    "url": "https://www.cocos-jpn.co.jp/news/2026/menu/1203-124316.html",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "2453955079",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2841,7 +2793,7 @@
    "endNote": "1月下旬終了予定",
    "url": "https://www.cocos-jpn.co.jp/news/2026/menu/1203-124316.html",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "bd79bb788d",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2857,7 +2809,7 @@
    "endNote": null,
    "url": "https://digitalpr.jp/r/149442",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "579282a27e",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2873,7 +2825,7 @@
    "endNote": "数量限定・予定数に達し次第終了",
    "url": "https://digitalpr.jp/r/149933",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "baf4fc4349",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2889,7 +2841,7 @@
    "endNote": "期間限定（終了日未定）・店舗により在庫切れで一時休止あり",
    "url": "https://www.royalhost.jp/news/images/notice20261209.pdf",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "4d6cb62ace",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2905,7 +2857,7 @@
    "endNote": "1月19日15時まで",
    "url": "https://prtimes.jp/main/html/rd/p/000000417.000023968.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "093aa5f5b3",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2921,7 +2873,7 @@
    "endNote": "1月19日15時まで",
    "url": "https://prtimes.jp/main/html/rd/p/000000417.000023968.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "2350366000",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2937,7 +2889,7 @@
    "endNote": "期間限定（終了日未定）",
    "url": "https://prtimes.jp/main/html/rd/p/000000210.000043540.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "64fa09a011",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2953,7 +2905,7 @@
    "endNote": "終了日未定",
    "url": "https://www.jolly-pasta.co.jp/info/press/JP_jollypasta_cheese_pasta_2612.pdf",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "a2f4eb0ce7",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2969,7 +2921,7 @@
    "endNote": "数量限定・なくなり次第終了",
    "url": "https://prtimes.jp/main/html/rd/p/000000095.000108441.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "a39bc3f24d",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -2985,7 +2937,7 @@
    "endNote": "数量限定・なくなり次第終了",
    "url": "https://prtimes.jp/main/html/rd/p/000000095.000108441.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "a1817311dc",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -3001,7 +2953,7 @@
    "endNote": null,
    "url": "https://prtimes.jp/main/html/rd/p/000000095.000108441.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "09be06acc2",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -3017,7 +2969,7 @@
    "endNote": "終了日未定・約900店舗の店内飲食限定",
    "url": "https://www.ichibanya.co.jp/comp/whatsnew/docs/b15728aa2655166ec1f56dc16045393955f95a29.pdf",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "7ef1ea22a5",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -3033,7 +2985,7 @@
    "endNote": "数量限定・なくなり次第終了",
    "url": "https://www.ichibanya.co.jp/comp/whatsnew/docs/0d1d63d182a46e3eecb93fa9e3b0281385d265b2.pdf",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "11db836b81",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -3049,7 +3001,7 @@
    "endNote": "数量限定・売り切れ次第終了",
    "url": "https://www.yakiniku-like.com/2026/12/11/dopa-me-out/",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "2d8c389dd1",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -3065,7 +3017,7 @@
    "endNote": "数量限定・売り切れ次第終了",
    "url": "https://www.yakiniku-like.com/2026/11/20/wagyu-gozen/",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "4440e8bbe0",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -3081,7 +3033,7 @@
    "endNote": "期間限定（終了日未記載）。店舗により12/1開始",
    "url": "https://one-karubi.1dining.co.jp/news/2026-winter-new-menu/",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "13790a3695",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -3097,7 +3049,7 @@
    "endNote": "冬の贅沢グルメフェア期間中（終了日未記載）",
    "url": "https://one-karubi.1dining.co.jp/menu_catergory/seasonmenu/",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "62533d3013",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -3113,7 +3065,7 @@
    "endNote": "2027年1月中旬まで・数量限定、売り切れ次第終了",
    "url": "https://prtimes.jp/main/html/rd/p/000000342.000038986.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "34e9b95146",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -3129,7 +3081,7 @@
    "endNote": null,
    "url": "https://www.gyukaku.ne.jp/pdf/nenmatsu_wagyu_2026.pdf",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "5f23a3db1d",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -3145,7 +3097,7 @@
    "endNote": "数量限定・なくなり次第終了",
    "url": "https://prtimes.jp/main/html/rd/p/000000714.000018604.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "bb3a71c811",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -3161,7 +3113,7 @@
    "endNote": "2027年2月中旬まで",
    "url": "https://www.yakiniku-king.jp/menu_all/season/2611_hokkaidofair/",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "2ef01b57fb",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -3177,7 +3129,7 @@
    "endNote": "2027年2月中旬まで",
    "url": "https://prtimes.jp/main/html/rd/p/000001566.000044964.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "59e2a90ff6",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -3193,7 +3145,7 @@
    "endNote": "数量限定・2027年2月中旬まで",
    "url": "https://prtimes.jp/main/html/rd/p/000001566.000044964.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "421746cd2e",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -3209,7 +3161,7 @@
    "endNote": "2027年2月中旬まで",
    "url": "https://prtimes.jp/main/html/rd/p/000001614.000044964.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "4f7d6e4f4e",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -3225,7 +3177,7 @@
    "endNote": "41店舗で先行販売（終了日未記載）",
    "url": "https://prtimes.com/main/html/rd/p/000000492.000007269.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "7263c24152",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -3241,7 +3193,7 @@
    "endNote": "期間限定（終了日未記載）",
    "url": "https://www.bronco.co.jp/feature/vegetable/20261113_winter_bronco_buffet/",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "f8c228fec6",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -3257,7 +3209,7 @@
    "endNote": "年末年始限定（詳細未発表）",
    "url": "https://www.bronco.co.jp/",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "3f629280a3",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -3273,7 +3225,7 @@
    "endNote": "冬の新メニュー（終了日未記載）",
    "url": "https://kushi-tanaka.com/news/entry/3401",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "6d84ab0a23",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -3289,7 +3241,7 @@
    "endNote": "冬の新メニュー（終了日未記載）",
    "url": "https://kushi-tanaka.com/news/entry/3401",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "7bdf27dfb2",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -3305,7 +3257,7 @@
    "endNote": "冬の新メニュー（終了日未記載）",
    "url": "https://kushi-tanaka.com/news/entry/3401",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "5ab688e789",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -3321,7 +3273,7 @@
    "endNote": null,
    "url": "https://torikizoku.co.jp/assets/uploads/2026/11/2026.11.24.pdf",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "2b3290cf23",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -3337,7 +3289,7 @@
    "endNote": null,
    "url": "https://torikizoku.co.jp/assets/uploads/2026/11/2026.11.30.pdf",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "9922d1343e",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -3353,7 +3305,7 @@
    "endNote": "数量限定（約5万食）・なくなり次第終了",
    "url": "https://torikizoku.co.jp/assets/uploads/2026/11/2026.11.30.pdf",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "746ff56a9d",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -3369,7 +3321,7 @@
    "endNote": null,
    "url": "https://prtimes.jp/main/html/rd/p/000000570.000037526.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "7ba5156f55",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -3385,7 +3337,7 @@
    "endNote": null,
    "url": "https://prtimes.jp/main/html/rd/p/000000570.000037526.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "83b6f9490d",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -3401,7 +3353,7 @@
    "endNote": null,
    "url": "https://prtimes.jp/main/html/rd/p/000000579.000037526.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "e226a14d95",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -3417,7 +3369,7 @@
    "endNote": "期間限定（終了日未記載）",
    "url": "https://prtimes.jp/main/html/rd/p/000000579.000037526.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "1ea97d726f",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -3433,7 +3385,7 @@
    "endNote": null,
    "url": "https://prtimes.jp/main/html/rd/p/000000573.000037526.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "7d6170d151",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -3449,7 +3401,7 @@
    "endNote": null,
    "url": "https://corp.pizzahut.jp/info/5581",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "d2a955c5ab",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -3465,7 +3417,7 @@
    "endNote": null,
    "url": "https://corp.pizzahut.jp/info/5581",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "e94d54cc24",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -3481,7 +3433,7 @@
    "endNote": "数量限定・なくなり次第終了",
    "url": "https://prtimes.jp/main/html/rd/p/000000543.000029053.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "b52dc90417",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -3497,7 +3449,7 @@
    "endNote": "数量限定・なくなり次第終了",
    "url": "https://prtimes.jp/main/html/rd/p/000000543.000029053.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "1fb333967c",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -3513,7 +3465,7 @@
    "endNote": "オンライン限定",
    "url": "https://prtimes.jp/main/html/rd/p/000000553.000029053.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "0094358e7e",
    "group": "food",
    "firstSeen": "2026-12-18"
@@ -3529,24 +3481,8 @@
    "endNote": "予告（実施予定期間）",
    "url": "https://www.sej.co.jp/cmp/milk2612.html",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "36e02335af",
-   "group": "conbini",
-   "firstSeen": "2026-12-18"
-  },
-  {
-   "store": "セブン-イレブン",
-   "name": "セブンカフェ 選べる青 セレクトブレンド30円引き",
-   "kind": "キャンペーン",
-   "desc": "年末の6日間、対象ブレンドが30円引き",
-   "price": null,
-   "start": "2026-12-26",
-   "end": "2026-12-31",
-   "endNote": "予告（実施予定期間）",
-   "url": "https://www.sej.co.jp/cmp/scsb2612.html",
-   "source": "公式サイト",
-   "checked": "2026-12-18",
-   "id": "4c91fdc17e",
    "group": "conbini",
    "firstSeen": "2026-12-18"
   },
@@ -3561,7 +3497,7 @@
    "endNote": null,
    "url": "https://www.sej.co.jp/products/a/item/092185/kanto/",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "ae0b482bea",
    "group": "conbini",
    "firstSeen": "2026-12-18"
@@ -3577,7 +3513,7 @@
    "endNote": null,
    "url": "https://www.sej.co.jp/products/a/item/043021/kanto/",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "b2ab67082c",
    "group": "conbini",
    "firstSeen": "2026-12-18"
@@ -3593,7 +3529,7 @@
    "endNote": "クーポン利用は3/8まで",
    "url": "https://www.family.co.jp/campaign/spot/famipay-mustbuy_hot-drink_cp.html",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "a7d3711920",
    "group": "conbini",
    "firstSeen": "2026-12-18"
@@ -3609,7 +3545,7 @@
    "endNote": "キャラクターくじは12/19開始",
    "url": "https://www.family.co.jp/campaign/spot/2612_fmat-minecraft_cp.html",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "53c4529007",
    "group": "conbini",
    "firstSeen": "2026-12-18"
@@ -3625,7 +3561,7 @@
    "endNote": null,
    "url": "https://www.family.co.jp/goods/dessert/1940183.html",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "8ce662faef",
    "group": "conbini",
    "firstSeen": "2026-12-18"
@@ -3641,7 +3577,7 @@
    "endNote": null,
    "url": "https://www.family.co.jp/goods/dessert/1940220.html",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "93bc4b3199",
    "group": "conbini",
    "firstSeen": "2026-12-18"
@@ -3657,7 +3593,7 @@
    "endNote": null,
    "url": "https://www.family.co.jp/goods/deli/1022445.html",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "81c76f3ea4",
    "group": "conbini",
    "firstSeen": "2026-12-18"
@@ -3673,24 +3609,8 @@
    "endNote": null,
    "url": "https://famima-online.family.co.jp/feature/ehoumaki",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "2bb8139f03",
-   "group": "conbini",
-   "firstSeen": "2026-12-18"
-  },
-  {
-   "store": "ローソン",
-   "name": "ローソンオリジナル成分無調整牛乳1000ml 20円引きクーポン",
-   "kind": "キャンペーン",
-   "desc": "アプリ会員向け、対象牛乳が20円引き",
-   "price": null,
-   "start": "2026-12-01",
-   "end": "2026-12-31",
-   "endNote": null,
-   "url": "https://www.lawson.co.jp/company/news/detail/1535418_2504.html",
-   "source": "プレスリリース",
-   "checked": "2026-12-18",
-   "id": "9b9680490f",
    "group": "conbini",
    "firstSeen": "2026-12-18"
   },
@@ -3705,7 +3625,7 @@
    "endNote": null,
    "url": "https://www.lawson.co.jp/company/news/detail/1535418_2504.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "1578b748f4",
    "group": "conbini",
    "firstSeen": "2026-12-18"
@@ -3721,24 +3641,8 @@
    "endNote": "店頭は1/26 18時まで、アプリは1/21まで",
    "url": "https://www.lawson.co.jp/company/news/detail/1535340_2504.html",
    "source": "プレスリリース",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "774354c1f8",
-   "group": "conbini",
-   "firstSeen": "2026-12-18"
-  },
-  {
-   "store": "ミニストップ",
-   "name": "ミニストップアプリ スタンプキャンペーン",
-   "kind": "キャンペーン",
-   "desc": "アプリ会員、100円以上購入でスタンプ→クーポン",
-   "price": null,
-   "start": "2026-12-01",
-   "end": "2026-12-31",
-   "endNote": null,
-   "url": "https://www.ministop.co.jp/campaign/post_313.html",
-   "source": "公式サイト",
-   "checked": "2026-12-18",
-   "id": "6faf29fbe0",
    "group": "conbini",
    "firstSeen": "2026-12-18"
   },
@@ -3753,7 +3657,7 @@
    "endNote": null,
    "url": "https://www.ministop.co.jp/syohin/sweets/parfait/mochiiri-oshiruko2026/",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "ddbf0ebb16",
    "group": "conbini",
    "firstSeen": "2026-12-18"
@@ -3769,7 +3673,7 @@
    "endNote": "Web予約は1/22 17:59まで",
    "url": "https://www.ministop.co.jp/syohin/reserve/ehoumaki2027/",
    "source": "公式サイト",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "id": "ab9a490c5c",
    "group": "conbini",
    "firstSeen": "2026-12-18"
@@ -3787,7 +3691,7 @@
    "endNote": "数量限定・販売終了時期未定",
    "url": "https://www.sukiya.jp/news/Press_sukiya_20261215_shimohuriwagyu.pdf",
    "source": "公式プレスリリース",
-   "checked": "2026-12-20",
+   "checked": "2027-01-01",
    "firstSeen": "2026-12-20"
   },
   {
@@ -3803,7 +3707,7 @@
    "endNote": "販売予定数に達し次第終了",
    "url": "https://www.akindo-sushiro.co.jp/campaign/detail.php?id=4636",
    "source": "公式サイト",
-   "checked": "2026-12-20",
+   "checked": "2027-01-01",
    "firstSeen": "2026-12-20"
   },
   {
@@ -3819,7 +3723,7 @@
    "endNote": "販売は2月1日〜3日予定",
    "url": "https://www.kappasushi.jp/cp/202702/kappanoehoumaki",
    "source": "公式サイト",
-   "checked": "2026-12-20",
+   "checked": "2027-01-01",
    "firstSeen": "2026-12-20"
   },
   {
@@ -3835,7 +3739,7 @@
    "endNote": "",
    "url": "https://www.family.co.jp/goods/newgoods/nextweek.html",
    "source": "公式サイト",
-   "checked": "2026-12-20",
+   "checked": "2027-01-01",
    "firstSeen": "2026-12-20"
   },
   {
@@ -3851,7 +3755,7 @@
    "endNote": "",
    "url": "https://www.family.co.jp/goods/newgoods/nextweek.html",
    "source": "公式サイト",
-   "checked": "2026-12-20",
+   "checked": "2027-01-01",
    "firstSeen": "2026-12-20"
   },
   {
@@ -3867,7 +3771,7 @@
    "endNote": "クーポン発行は12/28まで・利用は1/4まで",
    "url": "https://www.lawson.co.jp/lab/tsuushin/art/1535061_4659.html",
    "source": "公式サイト",
-   "checked": "2026-12-20",
+   "checked": "2027-01-01",
    "firstSeen": "2026-12-20"
   },
   {
@@ -3883,7 +3787,7 @@
    "endNote": "",
    "url": "https://www.lawson.co.jp/recommend/original/detail/1535380_1996.html",
    "source": "公式サイト",
-   "checked": "2026-12-20",
+   "checked": "2027-01-01",
    "firstSeen": "2026-12-20"
   },
   {
@@ -3899,7 +3803,7 @@
    "url": "https://prtimes.com/main/html/rd/p/000001042.000047538.html",
    "source": "プレスリリース",
    "id": "991e98613d",
-   "checked": "2026-12-21",
+   "checked": "2027-01-01",
    "firstSeen": "2026-12-21"
   },
   {
@@ -3915,7 +3819,7 @@
    "url": "https://www.hokkahokka-tei.jp/news/VHUsPX-a",
    "source": "公式サイト",
    "id": "2bca3b9605",
-   "checked": "2026-12-21",
+   "checked": "2027-01-01",
    "firstSeen": "2026-12-21"
   },
   {
@@ -3931,7 +3835,7 @@
    "url": "https://prtimes.com/main/html/rd/p/000001431.000155396.html",
    "source": "プレスリリース",
    "id": "6a9f323fab",
-   "checked": "2026-12-21",
+   "checked": "2027-01-01",
    "firstSeen": "2026-12-21"
   },
   {
@@ -3947,7 +3851,7 @@
    "url": "https://www.sej.co.jp/products/a/item/045128/kanto/",
    "source": "公式サイト",
    "id": "f853c16bb7",
-   "checked": "2026-12-21",
+   "checked": "2027-01-01",
    "firstSeen": "2026-12-21"
   },
   {
@@ -3963,7 +3867,7 @@
    "url": "https://www.yurakuseika.co.jp/news/8314/",
    "source": "メーカー公式",
    "id": "f0801514c6",
-   "checked": "2026-12-21",
+   "checked": "2027-01-01",
    "firstSeen": "2026-12-21"
   },
   {
@@ -3979,7 +3883,7 @@
    "url": "https://gourmetpress.net/1498648/",
    "source": "プレスリリース（チロルチョコ）",
    "id": "5668586f8b",
-   "checked": "2026-12-21",
+   "checked": "2027-01-01",
    "firstSeen": "2026-12-21"
   },
   {
@@ -5065,7 +4969,7 @@
    "endNote": "2027年2月上旬予定",
    "url": "https://www.mcdonalds.co.jp/company/news/2026/1221a/",
    "source": "公式サイト",
-   "checked": "2026-12-22",
+   "checked": "2027-01-01",
    "id": "d854a55db0",
    "group": "food",
    "firstSeen": "2026-12-22"
@@ -5081,7 +4985,7 @@
    "endNote": "数量限定・なくなり次第終了",
    "url": "https://japan.kfc.co.jp/news_release/8206",
    "source": "公式サイト",
-   "checked": "2026-12-22",
+   "checked": "2027-01-01",
    "id": "2b25773121",
    "group": "food",
    "firstSeen": "2026-12-22"
@@ -5097,7 +5001,7 @@
    "endNote": "なくなり次第終了・一部商品は販売期間が異なる",
    "url": "https://www.hama-sushi.co.jp/topics/2026/1221000890.html",
    "source": "公式サイト",
-   "checked": "2026-12-22",
+   "checked": "2027-01-01",
    "id": "41020b2bae",
    "group": "food",
    "firstSeen": "2026-12-22"
@@ -5113,7 +5017,7 @@
    "endNote": "終了日の記載なし",
    "url": "https://www.steak-don.jp/news_detail.html?num=1105",
    "source": "公式サイト",
-   "checked": "2026-12-22",
+   "checked": "2027-01-01",
    "id": "12ae38a84e",
    "group": "food",
    "firstSeen": "2026-12-22"
@@ -5129,7 +5033,7 @@
    "endNote": "企画ごとに期間が異なる",
    "url": "https://www.sej.co.jp/cmp/7fuku2612/",
    "source": "公式サイト",
-   "checked": "2026-12-22",
+   "checked": "2027-01-01",
    "id": "b81d47604c",
    "group": "conbini",
    "firstSeen": "2026-12-22"
@@ -5145,7 +5049,7 @@
    "endNote": "",
    "url": "https://www.lawson.co.jp/lab/uchicafe/art/1534958_4787.html",
    "source": "公式サイト",
-   "checked": "2026-12-22",
+   "checked": "2027-01-01",
    "id": "2af3153216",
    "group": "conbini",
    "firstSeen": "2026-12-22"
@@ -5163,7 +5067,7 @@
    "url": "https://www.mos.co.jp/company/pr_pdf/pr_261222_1.pdf",
    "source": "公式プレスリリース",
    "id": "ae9899bf43",
-   "checked": "2026-12-23",
+   "checked": "2027-01-01",
    "firstSeen": "2026-12-23"
   },
   {
@@ -5179,7 +5083,7 @@
    "url": "https://www.skylark.co.jp/bamiyan/menu/menu_detail.html?mid=115_81780",
    "source": "公式サイト",
    "id": "e5a8d8cf23",
-   "checked": "2026-12-23",
+   "checked": "2027-01-01",
    "firstSeen": "2026-12-23"
   },
   {
@@ -5195,7 +5099,7 @@
    "url": "https://kyodonewsprwire.jp/release/202612182664",
    "source": "公式プレスリリース",
    "id": "7cda689db3",
-   "checked": "2026-12-23",
+   "checked": "2027-01-01",
    "firstSeen": "2026-12-23"
   },
   {
@@ -5211,7 +5115,7 @@
    "url": "https://jp.marugame.com/menu/toshiake2027/",
    "source": "公式サイト",
    "id": "ca01bdabf8",
-   "checked": "2026-12-23",
+   "checked": "2027-01-01",
    "firstSeen": "2026-12-23"
   },
   {
@@ -5241,7 +5145,7 @@
    "endNote": "食材がなくなり次第終了",
    "url": "https://www.yoshinoya.com/wp-content/uploads/2026/12/21193455/news_2026122301.pdf",
    "source": "公式サイト",
-   "checked": "2026-12-24",
+   "checked": "2027-01-01",
    "id": "fa53551679",
    "group": "food",
    "firstSeen": "2026-12-24"
@@ -5257,24 +5161,8 @@
    "endNote": "店舗により価格が異なる",
    "url": "https://www.akindo-sushiro.co.jp/campaign/detail.php?id=4634",
    "source": "公式サイト",
-   "checked": "2026-12-24",
+   "checked": "2027-01-01",
    "id": "f49b69978c",
-   "group": "food",
-   "firstSeen": "2026-12-24"
-  },
-  {
-   "store": "はなまるうどん",
-   "name": "年越し天ぷら（上海老天・野菜かき揚げ）",
-   "kind": "大晦日限定",
-   "desc": "上海老天2本・野菜かき揚げ2個のセットがお得",
-   "price": "上海老天2本700円",
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "endNote": "なくなり次第終了",
-   "url": "https://www.hanamaruudon.com/news/2026/1223-12012.html",
-   "source": "公式サイト",
-   "checked": "2026-12-24",
-   "id": "727ed75cf4",
    "group": "food",
    "firstSeen": "2026-12-24"
   },
@@ -5289,7 +5177,7 @@
    "endNote": "数量限定・なくなり次第終了",
    "url": "https://japan.kfc.co.jp/news_release/8207",
    "source": "公式サイト",
-   "checked": "2026-12-24",
+   "checked": "2027-01-01",
    "id": "e54dec040b",
    "group": "food",
    "firstSeen": "2026-12-24"
@@ -5305,7 +5193,7 @@
    "endNote": "終了日の記載なし",
    "url": "https://www.matsuyafoods.co.jp/whatsnew/menu/207055.html",
    "source": "公式サイト",
-   "checked": "2026-12-24",
+   "checked": "2027-01-01",
    "id": "ce34219cd1",
    "group": "food",
    "firstSeen": "2026-12-24"
@@ -5321,7 +5209,7 @@
    "endNote": "数量限定",
    "url": "https://www.kurasushi.co.jp/topic/009277.html",
    "source": "公式サイト",
-   "checked": "2026-12-24",
+   "checked": "2027-01-01",
    "id": "07bad20325",
    "group": "food",
    "firstSeen": "2026-12-24"
@@ -5337,7 +5225,7 @@
    "endNote": "店舗により異なる",
    "url": "https://www.skylark.co.jp/gusto/menu/fair3/",
    "source": "公式サイト",
-   "checked": "2026-12-24",
+   "checked": "2027-01-01",
    "id": "eb93623f06",
    "group": "food",
    "firstSeen": "2026-12-24"
@@ -5355,7 +5243,7 @@
    "endNote": null,
    "url": "https://www.matsuyafoods.co.jp/matsuya/whatsnew/menu/201793.html",
    "source": "公式サイト",
-   "checked": "2026-12-24",
+   "checked": "2027-01-01",
    "firstSeen": "2026-12-24"
   },
   {
@@ -5371,7 +5259,7 @@
    "endNote": null,
    "url": "https://www.atpress.ne.jp/news/5931759",
    "source": "プレスリリース",
-   "checked": "2026-12-25",
+   "checked": "2027-01-01",
    "firstSeen": "2026-12-25"
   },
   {
@@ -5387,7 +5275,7 @@
    "endNote": "なくなり次第終了",
    "url": "https://prtimes.com/main/html/rd/p/000001413.000032350.html",
    "source": "プレスリリース",
-   "checked": "2026-12-25",
+   "checked": "2027-01-01",
    "firstSeen": "2026-12-25"
   },
   {
@@ -5403,7 +5291,7 @@
    "endNote": null,
    "url": "https://info.yayoiken.com/nabefair/2026",
    "source": "公式サイト",
-   "checked": "2026-12-25",
+   "checked": "2027-01-01",
    "firstSeen": "2026-12-25"
   },
   {
@@ -5419,7 +5307,7 @@
    "endNote": "2027年2月上旬予定",
    "url": "https://www.mcdonalds.co.jp/company/news/2026/1225a/",
    "source": "公式サイト",
-   "checked": "2026-12-26",
+   "checked": "2027-01-01",
    "firstSeen": "2026-12-26"
   },
   {
@@ -5435,7 +5323,7 @@
    "endNote": "冬季限定・終了日の記載なし",
    "url": "https://www.hottomotto.com/contents/news/20261225_new.html",
    "source": "公式サイト",
-   "checked": "2026-12-26",
+   "checked": "2027-01-01",
    "firstSeen": "2026-12-26"
   },
   {
@@ -5451,7 +5339,7 @@
    "endNote": "1月中・終了日の記載なし",
    "url": "https://www.jolly-pasta.co.jp/info/press/JP_jollypasta_cheese_pasta2_2701.pdf",
    "source": "公式サイト",
-   "checked": "2026-12-26",
+   "checked": "2027-01-01",
    "firstSeen": "2026-12-26"
   },
   {
@@ -5467,7 +5355,7 @@
    "endNote": "2027年1月下旬予定",
    "url": "https://www.cocos-jpn.co.jp/news/2026/menu/1224-126272.html",
    "source": "公式サイト",
-   "checked": "2026-12-26",
+   "checked": "2027-01-01",
    "firstSeen": "2026-12-26"
   },
   {
@@ -5483,7 +5371,7 @@
    "endNote": "",
    "url": "https://www.lawson.co.jp/lab/uchicafe/art/1534958_4787.html",
    "source": "公式サイト",
-   "checked": "2026-12-26",
+   "checked": "2027-01-01",
    "firstSeen": "2026-12-26"
   },
   {
@@ -5499,7 +5387,7 @@
    "endNote": "",
    "url": "https://www.sej.co.jp/products/a/nextweek/",
    "source": "セブン-イレブン公式「来週の新商品」",
-   "checked": "2026-12-27",
+   "checked": "2027-01-01",
    "firstSeen": "2026-12-27"
   },
   {
@@ -5515,7 +5403,7 @@
    "endNote": "",
    "url": "https://www.sej.co.jp/products/a/nextweek/",
    "source": "セブン-イレブン公式「来週の新商品」",
-   "checked": "2026-12-27",
+   "checked": "2027-01-01",
    "firstSeen": "2026-12-27"
   },
   {
@@ -5531,7 +5419,7 @@
    "endNote": "",
    "url": "https://www.lawson.co.jp/lab/uchicafe/art/1535275_4787.html",
    "source": "ローソン公式",
-   "checked": "2026-12-28",
+   "checked": "2027-01-01",
    "firstSeen": "2026-12-28"
   },
   {
@@ -5547,7 +5435,7 @@
    "endNote": "大福・ドーナツは沖縄県を除く",
    "url": "https://www.sej.co.jp/products/kohaku2612",
    "source": "セブン-イレブン公式",
-   "checked": "2026-12-28",
+   "checked": "2027-01-01",
    "firstSeen": "2026-12-28"
   },
   {
@@ -5563,23 +5451,7 @@
    "endNote": "地域により発売日が異なる",
    "url": "https://www.sej.co.jp/products/a/nextweek/area/tokai/",
    "source": "セブン-イレブン公式",
-   "checked": "2026-12-28",
-   "firstSeen": "2026-12-28"
-  },
-  {
-   "id": "f6873a66a6",
-   "group": "food",
-   "store": "夢庵",
-   "name": "年越し生そば・天ぷら（持ち帰り）",
-   "kind": "期間限定",
-   "desc": "年越し生そば天ぷらセットなど。購入で次回8％割引券",
-   "price": "1人前539円〜1,200円",
-   "start": "2026-12-28",
-   "end": "2026-12-31",
-   "endNote": "12/31は18時まで受け取り",
-   "url": "https://www.skylark.co.jp/yumean/menu/soba/",
-   "source": "夢庵公式",
-   "checked": "2026-12-28",
+   "checked": "2027-01-01",
    "firstSeen": "2026-12-28"
   },
   {
@@ -5595,7 +5467,7 @@
    "endNote": "終了日の記載なし",
    "url": "https://digitalpr.jp/r/151899",
    "source": "デニーズ公式発表",
-   "checked": "2026-12-29",
+   "checked": "2027-01-01",
    "firstSeen": "2026-12-29"
   },
   {
@@ -5611,7 +5483,7 @@
    "endNote": "",
    "url": "https://bestcalendar.jp/press/176553",
    "source": "サーティワン発表（ベストカレンダー掲載）",
-   "checked": "2026-12-29",
+   "checked": "2027-01-01",
    "firstSeen": "2026-12-29"
   },
   {
@@ -5627,7 +5499,7 @@
    "endNote": "順次発売・なくなり次第終了",
    "url": "https://bestcalendar.jp/press/176905",
    "source": "セブン‐イレブン発表（ベストカレンダー掲載）",
-   "checked": "2026-12-29",
+   "checked": "2027-01-01",
    "firstSeen": "2026-12-29"
   },
   {
@@ -5643,7 +5515,7 @@
    "endNote": "一部店舗のみの取り扱いあり",
    "url": "https://gourmet.watch.impress.co.jp/docs/news/2168034.html",
    "source": "グルメWatch（ローソン発表）",
-   "checked": "2026-12-29",
+   "checked": "2027-01-01",
    "firstSeen": "2026-12-29"
   },
   {
@@ -5691,7 +5563,7 @@
    "url": "https://gourmet.watch.impress.co.jp/docs/news/2165321.html",
    "source": "グルメWatch",
    "id": "95e3bcd923",
-   "checked": "2026-12-30",
+   "checked": "2027-01-01",
    "firstSeen": "2026-12-30"
   },
   {
@@ -5707,7 +5579,7 @@
    "url": "https://corp.pizzahut.jp/info/5701",
    "source": "公式プレスリリース",
    "id": "5f97a82965",
-   "checked": "2026-12-30",
+   "checked": "2027-01-01",
    "firstSeen": "2026-12-30"
   },
   {
@@ -5723,7 +5595,7 @@
    "url": "https://www.skylark.co.jp/yumean/campaign2/",
    "source": "公式サイト",
    "id": "5b4fcca504",
-   "checked": "2026-12-30",
+   "checked": "2027-01-01",
    "firstSeen": "2026-12-30"
   },
   {
@@ -5739,7 +5611,7 @@
    "url": "https://www.family.co.jp/company/news_releases/2026/20261225_02.html",
    "source": "公式ニュースリリース",
    "id": "5b3eff91f3",
-   "checked": "2026-12-30",
+   "checked": "2027-01-01",
    "firstSeen": "2026-12-30"
   },
   {
@@ -5755,7 +5627,7 @@
    "url": "https://www.family.co.jp/goods/ice/3451755.html",
    "source": "公式サイト",
    "id": "56d86698ef",
-   "checked": "2026-12-30",
+   "checked": "2027-01-01",
    "firstSeen": "2026-12-30"
   },
   {
@@ -5771,7 +5643,7 @@
    "url": "https://www.atpress.ne.jp/news/661542",
    "source": "公式プレスリリース",
    "id": "02a464114c",
-   "checked": "2026-12-30",
+   "checked": "2027-01-01",
    "firstSeen": "2026-12-30"
   },
   {
@@ -5785,7 +5657,7 @@
    "endNote": "一部数量限定・なくなり次第終了",
    "url": "https://kyodonewsprwire.jp/release/202612182664",
    "source": "公式プレスリリース",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "id": "6e405991cf",
    "group": "food",
    "firstSeen": "2026-12-31"
@@ -5801,7 +5673,7 @@
    "endNote": "1/12に第2弾",
    "url": "https://www.lawson.co.jp/lab/uchicafe/art/1535449_4787.html",
    "source": "公式サイト",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "id": "1f9e7f1236",
    "group": "conbini",
    "firstSeen": "2026-12-31"
@@ -5817,7 +5689,7 @@
    "endNote": "",
    "url": "https://www.atpress.ne.jp/news/8793403",
    "source": "公式プレスリリース",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "id": "13b519cb20",
    "group": "conbini",
    "firstSeen": "2026-12-31"
@@ -5833,7 +5705,7 @@
    "endNote": "地域により異なる",
    "url": "https://www.sej.co.jp/products/a/nextweek/",
    "source": "公式サイト",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "id": "ae6674f841",
    "group": "conbini",
    "firstSeen": "2026-12-31"
@@ -5849,10 +5721,26 @@
    "endNote": "地域により異なる",
    "url": "https://www.sej.co.jp/products/a/nextweek/",
    "source": "公式サイト",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "id": "2007671f10",
    "group": "conbini",
    "firstSeen": "2026-12-31"
+  },
+  {
+   "group": "food",
+   "store": "バーガーキング",
+   "name": "ザ・ワンパウンダー 26/27（26/27 T.O.P.）",
+   "kind": "期間限定",
+   "desc": "紅白カラーのパティ4枚の大型バーガー。購入でオリジナルステッカー（なくなり次第終了）",
+   "price": "単品2,490円／セット2,790円",
+   "start": "2026-12-18",
+   "end": null,
+   "endNote": "期間・数量限定（なくなり次第終了）",
+   "url": "https://gourmet.watch.impress.co.jp/docs/news/2165558.html",
+   "source": "グルメWatch（公式発表の記事）",
+   "checked": "2027-01-01",
+   "firstSeen": "2027-01-01",
+   "id": "41bfce564c"
   }
  ],
  "missing": [
